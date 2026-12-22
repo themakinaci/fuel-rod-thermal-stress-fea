@@ -30,11 +30,11 @@ Taze bir basınçlı su reaktörü (PWR) yakıt çubuğunda sıcaklık dağılı
 
 Pelette $q'$ doğrusal gücü düzgün üretilirse iletkenlik integrali merkez sıcaklığını doğrudan verir:
 
-$$\int_{T_s}^{T_0}k(T)\,dT=\frac{q'}{4\pi}$$
+$$\int_{T_s}^{T_0}k(T)\thinspace dT=\frac{q'}{4\pi}$$
 
 Uzun silindirde yüzey ve merkez gerilmesi, ortalama sıcaklıktan sapmayla belirlenir:
 
-$$\sigma_\theta(R)=\frac{\alpha E}{1-\nu}\,(T_{ort}-T_s),\qquad \sigma_\theta(0)=\frac{\alpha E}{2(1-\nu)}\,(T_{ort}-T_0)$$
+$$\sigma_\theta(R)=\frac{\alpha E}{1-\nu}\thinspace (T_{ort}-T_s),\qquad \sigma_\theta(0)=\frac{\alpha E}{2(1-\nu)}\thinspace (T_{ort}-T_0)$$
 
 Adım adım türetme ve sağlaması: [turetme.md](turetme.md).
 
