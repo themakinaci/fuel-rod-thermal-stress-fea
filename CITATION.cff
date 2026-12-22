@@ -6,6 +6,7 @@ authors:
   - name: themakinaci
     website: "https://github.com/themakinaci"
 repository-code: "https://github.com/themakinaci/fuel-rod-thermal-stress-fea"
+doi: 10.5281/zenodo.25545911
 license: MIT
 keywords:
   - fea

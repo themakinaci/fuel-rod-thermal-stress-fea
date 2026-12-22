@@ -1,6 +1,6 @@
 # Yakıt çubuğunda sıcaklık ve ısıl gerilme (Ansys Student 2026 R1)
 
-[![denetim](https://github.com/themakinaci/fuel-rod-thermal-stress-fea/actions/workflows/denetim.yml/badge.svg)](https://github.com/themakinaci/fuel-rod-thermal-stress-fea/actions/workflows/denetim.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25545911.svg)](https://doi.org/10.5281/zenodo.25545911) [![denetim](https://github.com/themakinaci/fuel-rod-thermal-stress-fea/actions/workflows/denetim.yml/badge.svg)](https://github.com/themakinaci/fuel-rod-thermal-stress-fea/actions/workflows/denetim.yml)
 
 Temperature and thermal stress in a fresh PWR fuel rod: steady-state conduction through pellet, gap and cladding, and elastic thermal stress in the UO₂ pellet. Axisymmetric Ansys Mechanical models are checked against a semi-analytical solution and a 270° 3D model. All runs are scripted; solver logs and results (CSV) are included. Documentation is in Turkish.
 
