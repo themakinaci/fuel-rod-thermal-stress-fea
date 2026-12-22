@@ -1,5 +1,7 @@
 # Yakıt çubuğunda sıcaklık ve ısıl gerilme (Ansys Student 2026 R1)
 
+[![denetim](https://github.com/themakinaci/fuel-rod-thermal-stress-fea/actions/workflows/denetim.yml/badge.svg)](https://github.com/themakinaci/fuel-rod-thermal-stress-fea/actions/workflows/denetim.yml)
+
 Temperature and thermal stress in a fresh PWR fuel rod: steady-state conduction through pellet, gap and cladding, and elastic thermal stress in the UO₂ pellet. Axisymmetric Ansys Mechanical models are checked against a semi-analytical solution and a 270° 3D model. All runs are scripted; solver logs and results (CSV) are included. Documentation is in Turkish.
 
 Taze bir basınçlı su reaktörü (PWR) yakıt çubuğunda sıcaklık dağılımı ve bunun UO₂ pelette oluşturduğu ısıl gerilme. Soru: Güç arttıkça pelet ne kadar ısınır, yüzeyi hangi güçte dayanımını aşar? Aynı problem elle (yarı analitik), 2B eksenel simetrik ve 3B Ansys modeliyle çözüldü.
@@ -130,9 +132,10 @@ log/       çözücü ve sürücü kayıtları
 
 ## Çalıştırma
 
-Elle çözüm ve grafikler Ansys gerektirmez (Python, numpy, scipy, pandas, matplotlib):
+Elle çözüm ve grafikler Ansys gerektirmez (Python):
 
 ```bash
+pip install -r requirements.txt
 python betik/elle_cozum.py     # hedefler ve malzeme tabloları
 python betik/gerilme_ek.py     # E(T) ve 10 mm'lik pelet
 python betik/aralik.py         # gaz aralığı modeli
@@ -143,7 +146,7 @@ python betik/grafik.py         # README grafikleri
 python betik/video.py          # canlandırma (ffmpeg gerekir)
 ```
 
-Son iki betik depodaki `sonuc/` dosyalarını okur; Ansys'i yeniden koşmak gerekmez. Ansys çözümlerinin sırası ve her betiğin görevi: [betik/calistir.md](betik/calistir.md). Ansys Student 2026 R1 ve Windows gerekir; bütün modeller öğrenci lisansının sınırları içindedir.
+`betik/denetim.py` bu hesapları baştan koşar, kayıtlı değerlerle karşılaştırır ve Ansys sonuçlarını 322 ölçütle yeniden sınar; GitHub her değişiklikte çalıştırır. Ansys çözümünün kendisini yinelemez. Son iki betik depodaki `sonuc/` dosyalarını okur; Ansys'i yeniden koşmak gerekmez. Ansys çözümlerinin sırası ve her betiğin görevi: [betik/calistir.md](betik/calistir.md). Ansys Student 2026 R1 ve Windows gerekir; bütün modeller öğrenci lisansının sınırları içindedir.
 
 ## Kaynaklar
 
