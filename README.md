@@ -12,6 +12,10 @@ Taze bir basınçlı su reaktörü (PWR) yakıt çubuğunda sıcaklık dağılı
 
 20 kW/m doğrusal güçte pelet merkezi 934 °C, yüzeyi 486 °C'dir. Sıcak merkez basmaya, soğuk yüzey çekmeye çalışır. 10 mm boyundaki gerçek pelette yüzey gerilmesi **5.5–6.7 kW/m** arasında malzemenin dayanımına ulaşır. Deneylerde ilk radyal çatlak yaklaşık 6 kW/m'de görülmüştür (Oguma 1983). PWR'lerde ortalama güç 17–19 kW/m olduğundan pelet olağan çalışmada çatlaktır; bu bir arıza değildir, parçaları metal kılıf tutar.
 
+![Güç arttıkça sıcaklık ve gerilme](gorsel/yakit_cubugu.gif)
+
+*Ansys sonuçlarından canlandırma. Solda pelet, gaz aralığı ve kılıfın enine kesiti, sağda 10 mm'lik peletin boyuna kesiti. Çatlak çizimi temsilidir. Tam çözünürlük: [yakit_cubugu.mp4](gorsel/yakit_cubugu.mp4).*
+
 ## Problem
 
 | Büyüklük | Değer | Kaynak |
@@ -119,7 +123,7 @@ Bütün hedef karşılaştırmaları, kararlar ve karşılaşılan sorunlar: [so
 betik/     elle çözüm, Ansys betikleri (SpaceClaim, Workbench, Mechanical), son işlem
 veri/      malzeme tabloları ve Ansys'ten önce hesaplanan hedefler
 sonuc/     Ansys sonuçları: profiller, alanlar, güç taramaları, ağlar
-gorsel/    Ansys görüntüleri ve grafikler
+gorsel/    Ansys görüntüleri, grafikler ve canlandırma
 log/       çözücü ve sürücü kayıtları
 ```
 
@@ -133,6 +137,7 @@ python betik/gerilme_ek.py     # E(T) ve 10 mm'lik pelet
 python betik/aralik.py         # gaz aralığı modeli
 python betik/halden.py         # Halden karşılaştırması
 python betik/grafik.py         # README grafikleri
+python betik/video.py          # canlandırma (ffmpeg gerekir)
 ```
 
 Ansys çözümlerinin sırası ve her betiğin görevi: [betik/calistir.md](betik/calistir.md). Ansys Student 2026 R1 ve Windows gerekir; bütün modeller öğrenci lisansının sınırları içindedir.
