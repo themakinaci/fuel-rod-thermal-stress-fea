@@ -1,0 +1,16 @@
+SetScriptVersion(Version="26.1")
+# Cozulmus projeyi acar (YAKIT_PROJE), Mechanical'i gorunur pencerede acar ve goruntu betigini (YAKIT_MECH) kosar. Proje kaydedilmez.
+import os, traceback
+KOK = os.environ["YAKIT_KOK"]; IS = os.environ["YAKIT_IS"]
+L = open(os.path.join(KOK, "log", "wbgor_" + IS + ".log"), "w")
+def log(s):
+    L.write(str(s) + "\n"); L.flush()
+try:
+    Open(FilePath=os.path.join(KOK, os.environ["YAKIT_PROJE"]))
+    s = GetAllSystems()[0]; log("sistem %s" % s.Name)
+    mo = s.GetContainer(ComponentName="Model")
+    mo.Edit(Interactive=True); log("Mechanical acildi")
+    mo.SendCommand(Language="Python", Command=open(os.path.join(KOK, os.environ["YAKIT_MECH"])).read()); log("goruntu betigi bitti")
+    mo.Exit(); log("BITTI")
+except:
+    log(traceback.format_exc()); log("HATA")

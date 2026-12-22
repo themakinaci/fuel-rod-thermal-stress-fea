@@ -1,0 +1,61 @@
+SetScriptVersion(Version="26.1")
+# Workbench betigi. Hangi geometri: YAKIT_IS (P10, C10, P40, P5). Malzemeleri tanimlar, geometriyi baglar, Mechanical betigini kosar.
+import os, traceback
+KOK = os.environ["YAKIT_KOK"]; IS = os.environ["YAKIT_IS"]; MECH = os.environ.get("YAKIT_MECH", "mech.py")
+L = open(os.path.join(KOK, "log", "wb_" + IS + ".log"), "w")
+def log(s):
+    L.write(str(s) + "\n"); L.flush()
+def oku(ad):
+    s = open(os.path.join(KOK, "veri", ad)).read().split("\n")[1:]
+    return [x.strip().split(",") for x in s if x.strip()]
+def malzeme(ed, ad, k, E=None):
+    """k: [(T_K, W/mK)] ya da tek sayi; E: [(T_C, GPa)] ya da tek sayi"""
+    m = ed.CreateMaterial(Name=ad)
+    p = m.CreateProperty(Name="Thermal Conductivity", Behavior="Isotropic")
+    if isinstance(k, list):
+        p.SetData(Variables=["Temperature", "Thermal Conductivity"],
+                  Values=[[t + " [K]" for t, v in k], [v + " [W m^-1 K^-1]" for t, v in k]])
+    else:
+        p.SetData(Variables=["Thermal Conductivity"], Values=[["%s [W m^-1 K^-1]" % k]])
+    if E is None: return
+    p = m.CreateProperty(Name="Elasticity", Behavior="Isotropic")
+    if isinstance(E, list):
+        p.SetData(Variables=["Temperature", "Young's Modulus", "Poisson's Ratio"],
+                  Values=[["%s [C]" % t for t, v in E], ["%s [GPa]" % v for t, v in E], ["0.316"] * len(E)])
+    else:
+        p.SetData(Variables=["Young's Modulus", "Poisson's Ratio"], Values=[["%s [GPa]" % E], ["0.316"]])
+    p = m.CreateProperty(Name="Coefficient of Thermal Expansion", Definition="Secant", Behavior="Isotropic")
+    tamam = False
+    for kw in ({"SheetName": "Coefficient of Thermal Expansion"},
+               {"SheetName": "Coefficient of Thermal Expansion", "SheetQualifiers": {"Definition Method": "", "Behavior": "Isotropic"}},
+               {"SheetQualifiers": {"Definition": "Secant", "Behavior": "Isotropic"}}):
+        try:
+            p.SetData(Variables=["Coefficient of Thermal Expansion"], Values=[["1.0e-5 [K^-1]"]], **kw)
+            log("%s genlesme: %s" % (ad, kw)); tamam = True; break
+        except Exception, e: log("denendi %s: %s" % (kw, e))
+    if not tamam: raise Exception("genlesme katsayisi yazilamadi")
+try:
+    s = GetTemplate(TemplateName="Steady-State Thermal", Solver="ANSYS").CreateSystem()
+    ed = s.GetContainer(ComponentName="Engineering Data")
+    uo2 = [(r[1], r[2]) for r in oku("uo2_iletkenlik.csv")]
+    ET = [(20, 195.95), (1300, 167.52)]
+    malzeme(ed, "UO2_k3_E200", 3.0, 200.0)
+    malzeme(ed, "UO2_kT_E200", uo2, 200.0)
+    malzeme(ed, "UO2_kT_ET", uo2, ET)
+    if IS == "C10":
+        malzeme(ed, "Gaz_5700", "0.47384")
+        malzeme(ed, "Zirkonyum", [(r[1], r[2]) for r in oku("zirkonyum_iletkenlik.csv")])
+    g = s.GetContainer(ComponentName="Geometry")
+    g.GetGeometryProperties().GeometryImportAnalysisType = "AnalysisType_2D"
+    g.SetFile(FilePath=os.path.join(KOK, "is", "geo", IS + ".scdocx"))
+    Save(FilePath=os.path.join(KOK, "is", IS + ".wbpj"), Overwrite=True)
+    mo = s.GetContainer(ComponentName="Model")
+    mo.Edit(Interactive=False)
+    log("Model acildi")
+    mo.SendCommand(Language="Python", Command=open(os.path.join(KOK, "betik", MECH)).read())
+    log("Mechanical betigi bitti")
+    mo.Exit()
+    Save(Overwrite=True)
+    log("BITTI")
+except:
+    log(traceback.format_exc()); log("HATA")

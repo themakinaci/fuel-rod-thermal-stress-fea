@@ -1,0 +1,851 @@
+
+ Ansys Mechanical Enterprise Academic Student      
+
+
+ *------------------------------------------------------------------*
+ |                                                                  |
+ |   W E L C O M E   T O   T H E   A N S Y S (R)  P R O G R A M     |
+ |                                                                  |
+ *------------------------------------------------------------------*
+
+
+
+
+ ***************************************************************
+ *         ANSYS MAPDL 2026 R1          LEGAL NOTICES          *
+ ***************************************************************
+ *                                                             *
+ * Copyright (c) 2026 Synopsys, Inc. and ANSYS, Inc.           *
+ * All rights reserved.                                        *
+ * Unauthorized use, distribution or duplication is            *
+ * prohibited.                                                 *
+ *                                                             *
+ * Ansys is a registered trademark of Ansys, Inc. or its       *
+ * subsidiaries in the United States or other countries.       *
+ * See the Ansys, Inc. online documentation or the Ansys, Inc. *
+ * documentation CD or online help for the complete Legal      *
+ * Notice.                                                     *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * THIS ANSYS SOFTWARE PRODUCT AND PROGRAM DOCUMENTATION       *
+ * INCLUDE TRADE SECRETS AND CONFIDENTIAL AND PROPRIETARY      *
+ * PRODUCTS OF ANSYS, INC., ITS SUBSIDIARIES, OR LICENSORS.    *
+ * The software products and documentation are furnished by    *
+ * Ansys, Inc. or its subsidiaries under a software license    *
+ * agreement that contains provisions concerning               *
+ * non-disclosure, copying, length and nature of use,          *
+ * compliance with exporting laws, warranties, disclaimers,    *
+ * limitations of liability, and remedies, and other           *
+ * provisions.  The software products and documentation may be *
+ * used, disclosed, transferred, or copied only in accordance  *
+ * with the terms and conditions of that software license      *
+ * agreement.                                                  *
+ *                                                             *
+ * Ansys, Inc. is a UL registered                              *
+ * ISO 9001:2015 company.                                      *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * This product is subject to U.S. laws governing export and   *
+ * re-export.                                                  *
+ *                                                             *
+ * For U.S. Government users, except as specifically granted   *
+ * by the Ansys, Inc. software license agreement, the use,     *
+ * duplication, or disclosure by the United States Government  *
+ * is subject to restrictions stated in the Ansys, Inc.        *
+ * software license agreement and FAR 12.212 (for non-DOD      *
+ * licenses).                                                  *
+ *                                                             *
+ ***************************************************************
+
+ 2026 R1 
+     
+ Point Releases and Patches installed:   
+     
+ Ansys, Inc. License Manager 2026 R1 
+ Discovery (full install) 2026 R1
+ Core WB Files 2026 R1   
+ optiSLang Core UI 2026 R1   
+ CFX (includes CFD-Post) 2026 R1 
+ Chemkin 2026 R1 
+ EnSight 2026 R1 
+ FENSAP-ICE 2026 R1  
+ Fluent (includes CFD-Post) 2026 R1  
+ Polyflow (includes CFD-Post) 2026 R1
+ Forte (includes EnSight) 2026 R1
+ Rocky 2026 R1   
+ TurboGrid 2026 R1   
+ ACIS Geometry Interface 2026 R1 
+ AutoCAD Geometry Interface 2026 R1  
+ Catia, Version 4 Geometry Interface 2026 R1 
+ Catia, Version 5 Geometry Interface 2026 R1 
+ Catia, Version 6 Geometry Interface 2026 R1 
+ Creo Elements/Direct Modeling Geometry Interface 2026 R1
+ Creo Parametric Geometry Interface 2026 R1  
+ Inventor Geometry Interface 2026 R1 
+ JTOpen Geometry Interface 2026 R1   
+ NX Geometry Interface 2026 R1   
+ Parasolid Geometry Interface  2026 R1   
+ Solid Edge Geometry Interface 2026 R1   
+ SOLIDWORKS Geometry Interface 2026 R1   
+ Speos 2026 R1   
+ SpaceClaim 2026 R1  
+ Speos RPC 2026 R1   
+ Zemax OpticStudio 2026 R1   
+ Dynamic Reporting 2026 R1   
+ Aqwa 2026 R1
+ Autodyn 2026 R1 
+ Material Calibration App 2026 R1
+ Mechanical Products 2026 R1 
+ Motion 2026 R1  
+ Academic Student 2026 R1
+
+
+          *****  MAPDL COMMAND LINE ARGUMENTS  *****
+  BATCH MODE REQUESTED (-b)    = NOLIST
+  INPUT FILE COPY MODE (-c)    = COPY
+  DISTRIBUTED MEMORY PARALLEL REQUESTED
+       4 PARALLEL PROCESSES REQUESTED WITH SINGLE THREAD PER PROCESS
+    TOTAL OF     4 CORES REQUESTED
+  INPUT FILE NAME              = D:\YakitCubugu_v6\YakitCubugu\is\3b\_ProjectScratch\Scr34C9\dummy.dat
+  OUTPUT FILE NAME             = D:\YakitCubugu_v6\YakitCubugu\is\3b\_ProjectScratch\Scr34C9\solve.out
+  START-UP FILE MODE           = NOREAD
+  STOP FILE MODE               = NOREAD
+
+ RELEASE= 2026 R1              BUILD= 26.1      UP20260202   VERSION=WINDOWS x64 
+ CURRENT JOBNAME=file0  22:58:55  DEC 22, 2026  Elapsed Time=       0.156
+
+
+ PARAMETER _DS_PROGRESS =     999.0000000    
+
+ /INPUT FILE= ds.dat  LINE=       0
+
+
+
+ *** NOTE ***                            ELAPSED TIME =       6.390   TIME= 22:58:55
+ The /CONFIG,NOELDB command is not valid in a distributed memory         
+ parallel solution.  Command is ignored.                                 
+
+ *GET  _WALLSTRT  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.178002919E-02
+
+ TITLE= 
+ G3B--Gerilme 3B                                                               
+
+  ACT Extensions:
+      LSDYNA, 2026.1
+      5f463412-bd3e-484b-87e7-cbc0a665e474, wbex
+      ANSYSMotion, 2026.1
+      20180725-3f81-49eb-9f31-41364844c769, wbex
+
+ SET PARAMETER DIMENSIONS ON  _WB_PROJECTSCRATCH_DIR
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_PROJECTSCRATCH_DIR(1) = D:\YakitCubugu_v6\YakitCubugu\is\3b\_ProjectScratch\Scr34C9\
+
+ SET PARAMETER DIMENSIONS ON  _WB_SOLVERFILES_DIR
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_SOLVERFILES_DIR(1) = D:\YakitCubugu_v6\YakitCubugu\is\3b\G3B_files\dp0\SYS-1\MECH\
+
+ SET PARAMETER DIMENSIONS ON  _WB_USERFILES_DIR
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_USERFILES_DIR(1) = D:\YakitCubugu_v6\YakitCubugu\is\3b\G3B_files\user_files\
+ --- Data in consistent NMM units. See Solving Units in the help system for more
+
+ MPA UNITS SPECIFIED FOR INTERNAL    
+  LENGTH      = MILLIMETERS (mm)
+  MASS        = TONNE (Mg)
+  TIME        = SECONDS (sec)
+  TEMPERATURE = CELSIUS (C)
+  TOFFSET     = 273.0
+  FORCE       = NEWTON (N)
+  HEAT        = MILLIJOULES (mJ)
+
+ INPUT  UNITS ARE ALSO SET TO MPA 
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:58:55  DEC 22, 2026 Elapsed Time=      6.416
+
+ G3B--Gerilme 3B                                                               
+
+
+
+          ***** MAPDL ANALYSIS DEFINITION (PREP7) *****
+ *********** Send User Defined Coordinate System(s) ***********
+ *********** Nodes for the whole assembly ***********
+ *********** Elements for Body 1 'pelet_alt90c' ***********
+ *********** Elements for Body 2 'pelet_alt90a' ***********
+ *********** Elements for Body 3 'pelet_alt90b' ***********
+ *********** Elements for Body 4 'pelet_alt180c' ***********
+ *********** Elements for Body 5 'pelet_alt180a' ***********
+ *********** Elements for Body 6 'pelet_alt180b' ***********
+ *********** Elements for Body 7 'pelet_alt270c' ***********
+ *********** Elements for Body 8 'pelet_alt270a' ***********
+ *********** Elements for Body 9 'pelet_alt270b' ***********
+ *********** Elements for Body 10 'pelet_ust90c' ***********
+ *********** Elements for Body 11 'pelet_ust90a' ***********
+ *********** Elements for Body 12 'pelet_ust90b' ***********
+ *********** Elements for Body 13 'pelet_ust180c' ***********
+ *********** Elements for Body 14 'pelet_ust180a' ***********
+ *********** Elements for Body 15 'pelet_ust180b' ***********
+ *********** Elements for Body 16 'pelet_ust270c' ***********
+ *********** Elements for Body 17 'pelet_ust270a' ***********
+ *********** Elements for Body 18 'pelet_ust270b' ***********
+ *********** Set Reference Temperature ***********
+ *********** Send Materials ***********
+ ******* Constant Zero Displacement X *******
+ ******* Constant Zero Displacement Y *******
+ ******* Constant Zero Displacement Z *******
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =         7.317
+
+
+ --- Number of total nodes = 75317
+ --- Number of contact elements = 0
+ --- Number of spring elements = 0
+ --- Number of bearing elements = 0
+ --- Number of solid elements = 17472
+ --- Number of condensed parts = 0
+ --- Number of total elements = 17472
+
+ *GET  _WALLBSOL  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.203482792E-02
+ ****************************************************************************
+ *************************    SOLUTION       ********************************
+ ****************************************************************************
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+
+ PERFORM A STATIC ANALYSIS
+  THIS WILL BE A NEW ANALYSIS
+
+ PARAMETER _THICKRATIO =     1.000000000    
+
+ USE PRECONDITIONED CONJUGATE GRADIENT SOLVER
+  CONVERGENCE TOLERANCE = 1.00000E-08
+  MAXIMUM ITERATION     = NumNode*DofPerNode*  1.0000    
+
+ CONTACT INFORMATION PRINTOUT LEVEL       1
+
+ CHECK INITIAL OPEN/CLOSED STATUS OF SELECTED CONTACT ELEMENTS
+      AND LIST DETAILED CONTACT PAIR INFORMATION
+
+ SPLIT CONTACT SURFACES AT SOLVE PHASE
+
+    NUMBER OF SPLITTING TBD BY PROGRAM
+
+ DO NOT COMBINE ELEMENT MATRIX FILES (.emat) AFTER DISTRIBUTED PARALLEL SOLUTION
+
+ DO NOT COMBINE ELEMENT SAVE DATA FILES (.esav) AFTER DISTRIBUTED PARALLEL SOLUTION
+
+ NLDIAG: Nonlinear diagnostics CONT option is set to ON. 
+         Writing frequency : each ITERATION.
+
+ DO NOT SAVE ANY RESTART FILES AT ALL
+ ****************************************************
+ ******************* SOLVE FOR LS 1 OF 1 ****************
+ *********** Create Imported Load "Imported Body Temperature" ***********
+
+ PRINTOUT RESUMED BY /GOP
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  1.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPTH ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ *GET  ANSINTER_  FROM  ACTI  ITEM=INT        VALUE=  0.00000000    
+
+ *IF  ANSINTER_  ( =   0.00000     )  NE  
+      0  ( =   0.00000     )  THEN    
+
+ *ENDIF
+
+ *** NOTE ***                            ELAPSED TIME =       7.843   TIME= 22:58:57
+ The automatic domain decomposition logic has selected the MESH domain   
+ decomposition method with 4 processes per solution.                     
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** WARNING ***                         ELAPSED TIME =       8.066   TIME= 22:58:57
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** NOTE ***                            ELAPSED TIME =       8.267   TIME= 22:58:57
+ The model data was checked and warning messages were found.             
+  Please review output or errors file (                                  
+ D:\YakitCubugu_v6\YakitCubugu\is\3b\_ProjectScratch\Scr34C9\file0.err   
+ ) for these warning messages.                                           
+
+ *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
+      --- GIVE SUGGESTIONS AND RESET THE KEY OPTIONS ---
+
+ ELEMENT TYPE         1 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         2 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         3 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         4 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         5 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         6 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         7 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         8 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE         9 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE        10 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE        11 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE        12 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE        13 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE        14 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE        15 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE        16 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE        17 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+ ELEMENT TYPE        18 IS SOLID186. KEYOPT(2)=0 IS SUGGESTED AND HAS BEEN RESET.
+  KEYOPT(1-12)=    0    0    0    0    0    0    0    0    0    0    0    0
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:58:57  DEC 22, 2026 Elapsed Time=      8.279
+
+ G3B--Gerilme 3B                                                               
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .3-D                  
+   DEGREES OF FREEDOM. . . . . . UX   UY   UZ  
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .STATIC (STEADY-STATE)
+   OFFSET TEMPERATURE FROM ABSOLUTE ZERO . . . . .  273.15    
+   EQUATION SOLVER OPTION. . . . . . . . . . . . .PCG                
+      TOLERANCE. . . . . . . . . . . . . . . . . . 1.00000E-08
+   GLOBALLY ASSEMBLED MATRIX . . . . . . . . . . .SYMMETRIC  
+
+ *** NOTE ***                            ELAPSED TIME =       8.301   TIME= 22:58:57
+ Property KXX of material 1 is defined over a temperature range from     
+ 26.85 to 2826.85 which does not include the uniform temperature (20).   
+ Change either temperature range or the uniform temperature.  Checking   
+ for this condition discontinues.                                        
+
+ *** WARNING ***                         ELAPSED TIME =       8.316   TIME= 22:58:57
+ It has been detected that you are using reduced integration brick       
+ elements along with the PCG solver (EQSLV,PCG).  Please verify that     
+ you have multiple elements through the thickness in your model or       
+ switch to the SPARSE solver (EQSLV,SPARSE).                             
+
+ *** NOTE ***                            ELAPSED TIME =       8.316   TIME= 22:58:57
+ The conditions for direct assembly have been met.  No .emat or .erot    
+ files will be produced.                                                 
+
+  
+  
+     D I S T R I B U T E D   D O M A I N   D E C O M P O S E R
+  
+  ...Number of elements: 17472
+  ...Number of nodes:    75317
+  ...Decompose to 4 CPU domains
+  ...Element load balance ratio =     1.000
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     1
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  1.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      EPTH        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+
+ *** NOTE ***                            ELAPSED TIME =       8.945   TIME= 22:58:58
+ The PCG solver has automatically set the level of difficulty for this   
+ model to 2.                                                             
+
+ Range of element maximum matrix coefficients in global coordinates
+ Maximum = 117435.914 at element 1952.                                   
+ Minimum = 60948.3804 at element 16435.                                  
+
+   *** ELEMENT MATRIX FORMULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1       832  SOLID186          0.4355   0.000523479
+        2      1040  SOLID186          0.6333   0.000608967
+        3      1040  SOLID186          0.5732   0.000551154
+        4       832  SOLID186          0.4011   0.000482081
+        5      1040  SOLID186          0.4748   0.000456553
+        6      1040  SOLID186          0.7871   0.000756795
+        7       832  SOLID186          0.4138   0.000497306
+        8      1040  SOLID186          0.5902   0.000567500
+        9      1040  SOLID186          0.5304   0.000509971
+       10       832  SOLID186          0.4505   0.000541438
+       11      1040  SOLID186          0.5318   0.000511356
+       12      1040  SOLID186          0.5802   0.000557919
+       13       832  SOLID186          0.3659   0.000439772
+       14      1040  SOLID186          0.7920   0.000761552
+       15      1040  SOLID186          0.5336   0.000513065
+       16       832  SOLID186          0.4858   0.000583890
+       17      1040  SOLID186          0.5549   0.000533549
+       18      1040  SOLID186          0.5423   0.000521424
+ Elapsed Time at end of element matrix formulation = 12.6083007.         
+ Iteration=    10 Ratio=  0.161090     Limit=  1.000000E-08 Wall=     0.5
+ Iteration=    75 Ratio=  9.032773E-04 Limit=  1.000000E-08 Wall=     4.0
+ Iteration=   160 Ratio=  2.881735E-06 Limit=  1.000000E-08 Wall=     7.2
+ Iteration=     5 Ratio=  0.100541     Limit=  1.722594E-02 Wall=     0.1
+ Iteration=    10 Ratio=  3.626067E-02 Limit=  1.722594E-02 Wall=     0.3
+ Iteration=    15 Ratio=  1.830240E-02 Limit=  1.722594E-02 Wall=     0.5
+ Iteration=    20 Ratio=  6.684138E-03 Limit=  1.722594E-02 Wall=     0.7
+ Iteration=    25 Ratio=  3.449051E-03 Limit=  1.722594E-02 Wall=     0.2
+ Iteration=    30 Ratio=  1.245795E-03 Limit=  1.722594E-02 Wall=     0.2
+ Iteration=    35 Ratio=  7.158983E-04 Limit=  1.722594E-02 Wall=     0.2
+ Iteration=    40 Ratio=  4.381686E-04 Limit=  1.722594E-02 Wall=     0.2
+ Iteration=    45 Ratio=  3.384177E-04 Limit=  1.722594E-02 Wall=     0.3
+ Iteration=    50 Ratio=  2.335669E-04 Limit=  1.722594E-02 Wall=     0.3
+ Iteration=    55 Ratio=  1.781453E-04 Limit=  1.722594E-02 Wall=     0.3
+
+ DISTRIBUTED PCG SOLVER SOLUTION CONVERGED
+
+ DISTRIBUTED PCG SOLVER SOLUTION STATISTICS
+
+   NUMBER OF ITERATIONS=         266
+   NUMBER OF EQUATIONS =      225951
+   CALCULATED NORM     = 0.95623E-08
+   SPECIFIED TOLERANCE = 0.10000E-07
+   TOTAL CPU TIME (sec)=        4.34
+   TOTAL WALL TIME(sec)=       13.66
+   TOTAL MEMORY (GB)   =        0.18
+
+
+   *** ELEMENT RESULT CALCULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1       832  SOLID186          0.2066   0.000248329
+        2      1040  SOLID186          0.2335   0.000224478
+        3      1040  SOLID186          0.2538   0.000244051
+        4       832  SOLID186          0.2686   0.000322803
+        5      1040  SOLID186          0.3025   0.000290834
+        6      1040  SOLID186          0.2661   0.000255875
+        7       832  SOLID186          0.2117   0.000254400
+        8      1040  SOLID186          0.2649   0.000254668
+        9      1040  SOLID186          0.2462   0.000236710
+       10       832  SOLID186          0.1845   0.000221713
+       11      1040  SOLID186          0.2495   0.000239930
+       12      1040  SOLID186          0.2823   0.000271489
+       13       832  SOLID186          0.2400   0.000288406
+       14      1040  SOLID186          0.2902   0.000279046
+       15      1040  SOLID186          0.2993   0.000287754
+       16       832  SOLID186          0.2430   0.000292047
+       17      1040  SOLID186          0.2345   0.000225477
+       18      1040  SOLID186          0.2690   0.000258643
+
+   *** NODAL LOAD CALCULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1       832  SOLID186          0.0319   0.000038400
+        2      1040  SOLID186          0.0381   0.000036605
+        3      1040  SOLID186          0.0374   0.000035990
+        4       832  SOLID186          0.0477   0.000057314
+        5      1040  SOLID186          0.0514   0.000049460
+        6      1040  SOLID186          0.0526   0.000050548
+        7       832  SOLID186          0.0172   0.000020714
+        8      1040  SOLID186          0.0333   0.000032054
+        9      1040  SOLID186          0.0397   0.000038186
+       10       832  SOLID186          0.0223   0.000026808
+       11      1040  SOLID186          0.0297   0.000028552
+       12      1040  SOLID186          0.0392   0.000037682
+       13       832  SOLID186          0.0356   0.000042824
+       14      1040  SOLID186          0.0505   0.000048515
+       15      1040  SOLID186          0.0547   0.000052569
+       16       832  SOLID186          0.0228   0.000027409
+       17      1040  SOLID186          0.0373   0.000035826
+       18      1040  SOLID186          0.0269   0.000025830
+ *** LOAD STEP     1   SUBSTEP     1  COMPLETED.    CUM ITER =      1
+ *** TIME =   1.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+
+
+ *** MAPDL BINARY FILE STATISTICS
+  BUFFER SIZE USED= 16384
+        6.500 MB WRITTEN ON RESULTS FILE: file0.rst
+ *************** Write FE CONNECTORS *********
+
+ WRITE OUT CONSTRAINT EQUATIONS TO FILE= file.ce                                                                                                                                                                                                                                                             
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 1 *************
+
+ FINISH SOLUTION PROCESSING
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        28.390
+
+
+
+ *GET  _WALLASOL  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.788605197E-02
+
+ PRINTOUT RESUMED BY /GOP
+
+ *GET  _PCGITER  FROM  ACTI  ITEM=SOLU CGIT  VALUE=  266.000000    
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   22:59:17  DEC 22, 2026 Elapsed Time=     28.412
+
+ G3B--Gerilme 3B                                                               
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ *** NOTE ***                            ELAPSED TIME =      28.415   TIME= 22:59:17
+ Reading results into the database (SET command) will update the current 
+ displacement and force boundary conditions in the database with the     
+ values from the results file for that load set.  Note that any          
+ subsequent solutions will use these values unless action is taken to    
+ either SAVE the current values or not overwrite them (/EXIT,NOSAVE).    
+ You have already entered the general postprocessor (POST1).             
+
+ Use Full element graphics for all elements
+
+ SELECT ALL ENTITIES OF TYPE= ALL  AND BELOW
+
+ COORDINATE SYSTEM         11 DEFINITION.  TYPE= 1  (CYLINDRICAL)
+   XC,YC,ZC=  0.0000      0.0000      0.0000    
+   ANGLES=    0.00  -90.00    0.00   PARAMETERS=   1.000   1.000
+   ORIENTATION=  1.00  0.00  0.00   0.00  0.00 -1.00   0.00  1.00  0.00
+
+ ACTIVE COORDINATE SYSTEM SET TO        11  (CYLINDRICAL)
+
+ ACTIVE COORDINATE SYSTEM SET TO         11  (CYLINDRICAL)
+
+ SELECT      ALL NODES HAVING ANY ELEMENT IN ELEMENT SET.
+ CONSIDER ONLY CORNER NODES
+
+      19305 NODES (OF      75317  DEFINED) SELECTED FROM
+    17472 SELECTED ELEMENTS BY NSLE COMMAND.
+
+ *GET  NMX       FROM  NODE  ITEM=NUM  MAXD  VALUE=  75317.0000     
+
+ SET PARAMETER DIMENSIONS ON  NID TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  MSK TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  KOX TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  KOY TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  KOZ TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  DTE TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  DSX TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  DSY TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  DSZ TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  DUX TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ SET PARAMETER DIMENSIONS ON  DUZ TYPE=ARRA  DIMENSIONS= 75317     1     1
+
+ VECTOR FILL OPERATION  *VFILL  
+  NID(1) = RAMP
+ VECTOR LENGTH=   75317
+ INITIAL VALUE=  1.0000      STEP INCREMENT=  1.0000    
+
+ VECTOR GET OPERATION  MSK(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  NSEL      
+
+ VECTOR GET OPERATION  KOX(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  LOC   X   
+
+ VECTOR GET OPERATION  KOY(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  LOC   Y   
+
+ VECTOR GET OPERATION  KOZ(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  LOC   Z   
+
+ OPENED FILE= sonuc.txt FOR COMMAND FILE DATA 
+
+
+
+ USE LAST SUBSTEP ON RESULT FILE  FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     1
+   TIME/FREQUENCY=  1.0000    
+ TITLE= G3B--Gerilme 3B                                                         
+
+ RSYS KEY SET TO  11
+
+ USE COORDINATE SYSTEM  11 FOR SOLUTION RESULTS
+
+ VECTOR GET OPERATION  DTE(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  BFE   TEMP
+
+ VECTOR GET OPERATION  DSX(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  S     X   
+
+ *** WARNING ***                         ELAPSED TIME =      29.133   TIME= 22:59:18
+ The selected element set contains mixed materials.                      
+  This could invalidate error estimation.                                
+
+ *** WARNING ***                         ELAPSED TIME =      29.536   TIME= 22:59:18
+ Some entities requested in the *VGET were undefined.                    
+
+ VECTOR GET OPERATION  DSY(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  S     Y   
+
+ *** WARNING ***                         ELAPSED TIME =      29.565   TIME= 22:59:18
+ Some entities requested in the *VGET were undefined.                    
+
+ VECTOR GET OPERATION  DSZ(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  S     Z   
+
+ *** WARNING ***                         ELAPSED TIME =      29.596   TIME= 22:59:18
+ Some entities requested in the *VGET were undefined.                    
+
+ VECTOR GET OPERATION  DUX(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  U     X   
+
+ VECTOR GET OPERATION  DUZ(1)  VECTOR LENGTH=   75317
+ NAME= NODE         1  U     Z   
+
+ SET MASK VECTOR TO  MSK(1:75317)
+
+  COMMAND FILE CLOSED 
+
+
+ Set Encoding of XML File to:ISO-8859-1
+
+ Set Output of XML File to:
+     PARM,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,
+         ,     ,     ,     ,     ,     ,     ,
+
+ DATABASE WRITTEN ON FILE  parm.xml                                                                                                                                                                                                                                                            
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        32.052
+
+
+
+ PRINTOUT RESUMED BY /GOP
+
+ *GET  _WALLDONE  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.890354358E-02
+
+ PARAMETER _PREPTIME =    0.9172754000    
+
+ PARAMETER _SOLVTIME =     21.06440660    
+
+ PARAMETER _POSTTIME =     3.662969800    
+
+ PARAMETER _TOTALTIM =     25.64465180    
+
+ *GET  _DLBRATIO  FROM  ACTI  ITEM=SOLU DLBR  VALUE=  1.00000000    
+
+ *GET  _COMBTIME  FROM  ACTI  ITEM=SOLU COMB  VALUE= 0.152281700    
+
+ *GET  _SSMODE   FROM  ACTI  ITEM=SOLU SSMM  VALUE=  2.00000000    
+
+ *GET  _NDOFS    FROM  ACTI  ITEM=SOLU NDOF  VALUE=  220864.000    
+
+ *GET  _SOL_END_TIME  FROM  ACTI  ITEM=SET  TIME  VALUE=  1.00000000    
+
+ *IF  _sol_end_time  ( =   1.00000     )  EQ  
+      1.000000  ( =   1.00000     )  THEN    
+
+ /FCLEAN COMMAND REMOVING ALL LOCAL FILES
+
+ *ENDIF
+ --- Total number of nodes = 75317
+ --- Total number of elements = 17472
+ --- Element load balance ratio = 1
+ --- Time to combine distributed files = 0.1522817
+ --- Sparse memory mode = 2
+ --- Number of DOF = 220864
+
+ EXIT MAPDL WITHOUT SAVING DATABASE
+
+
+ NUMBER OF WARNING MESSAGES ENCOUNTERED=          6
+ NUMBER OF ERROR   MESSAGES ENCOUNTERED=          0
+
++--------------------- M A P D L   S T A T I S T I C S ------------------------+
+
+Release: 2026 R1            Build: 26.1       Update: UP20260202   Platform: WINDOWS x64 
+Date Run: 12/22/2026   Time: 22:59     Process ID: 15420
+Operating System: Windows 11  (Build: 26300)
+
+Processor Model: 12th Gen Intel(R) Core(TM) i5-12400F
+
+Compiler: Intel(R) Fortran Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) C/C++ Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) oneAPI Math Kernel Library Version 2024.2.3-Product Build 20250403
+
+Number of machines requested            :    1
+Total number of cores available         :   12
+Number of physical cores available      :    6
+Number of processes requested           :    4
+Number of threads per process requested :    1
+Total number of cores requested         :    4 (Distributed Memory Parallel)               
+MPI Type: INTELMPI
+MPI Version: Intel(R) MPI Library 2021.16 for Windows* OS
+
+
+GPU Acceleration: Not Requested
+
+Job Name: file0
+Input File: dummy.dat
+
+  Core                Machine Name   Working Directory
+ -----------------------------------------------------
+     0             <bilgisayar>   D:\YakitCubugu_v6\YakitCubugu\is\3b\_ProjectScratch\Scr34C9
+     1             <bilgisayar>   D:\YakitCubugu_v6\YakitCubugu\is\3b\_ProjectScratch\Scr34C9
+     2             <bilgisayar>   D:\YakitCubugu_v6\YakitCubugu\is\3b\_ProjectScratch\Scr34C9
+     3             <bilgisayar>   D:\YakitCubugu_v6\YakitCubugu\is\3b\_ProjectScratch\Scr34C9
+ 
+Latency time from master to core     1 =    5.455 microseconds
+Latency time from master to core     2 =   25.787 microseconds
+Latency time from master to core     3 =   29.014 microseconds
+ 
+Communication speed from master to core     1 =   947.53 MB/sec
+Communication speed from master to core     2 =   998.59 MB/sec
+Communication speed from master to core     3 =  1249.53 MB/sec
+
+Total CPU time for main thread                    :        9.9 seconds
+Total CPU time summed for all threads             :       11.5 seconds
+
+Elapsed time spent obtaining a license            :        0.6 seconds
+Elapsed time spent pre-processing model (/PREP7)  :        0.9 seconds
+Elapsed time spent solution - preprocessing       :        1.0 seconds
+Elapsed time spent computing solution             :       19.0 seconds
+   Elapsed time in element formation & assembly   :        3.7 seconds
+   Elapsed time in equation solver                :       13.8 seconds
+   Elapsed time in element result calculations    :        1.5 seconds
+Elapsed time spent solution - postprocessing      :        0.2 seconds
+Elapsed time spent post-processing model (/POST1) :        3.6 seconds
+ 
+Equation solver used                              :            PCG (symmetric)
+PCG equation solver computational rate            :        2.6 Gflops
+
+Sum of disk space used on all processes           :       62.5 MB
+
+Sum of memory used on all processes               :      901.0 MB
+Sum of memory allocated on all processes          :     3168.0 MB
+Physical memory available                         :         16 GB
+Total amount of I/O written to disk               :        0.1 GB
+Total amount of I/O read from disk                :        0.0 GB
+
++------------------ E N D   M A P D L   S T A T I S T I C S -------------------+
+
+
+ *-----------------------------------------------------------------------------*
+ |                                                                             |
+ |                               RUN COMPLETED                                 |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Ansys MAPDL 2026 R1         Build 26.1         UP20260202    WINDOWS x64   |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Database Requested(-db)     1024 MB     Scratch Memory Requested   1024 MB |
+ |  Max Database Used(Master)    117 MB     Max Scratch Used(Master)    214 MB |
+ |  Max Database Used(Workers)     1 MB     Max Scratch Used(Workers)   189 MB |
+ |  Sum Database Used(All)       120 MB     Sum Scratch Used(All)       781 MB |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |        CP Time      (sec) =         11.484       Time  =  22:59:32          |
+ |        Elapsed Time (sec) =         43.018       Date  =  12/22/2026        |
+ |                                                                             |
+ *-----------------------------------------------------------------------------*

@@ -1,0 +1,55 @@
+19:13:12 wb_C10.log: BITTI, 110 s
+19:15:44 wb_P10.log: kendi baslattigim surec kapatildi: SpaceClaim.exe (33552)
+19:15:44 wb_P10.log: BITTI, 262 s
+19:19:39 wb_C10.log: BITTI, 227 s
+19:22:23 wb_C10.log: BITTI, 120 s
+19:24:52 wb_P10.log: kendi baslattigim surec kapatildi: SpaceClaim.exe (11940)
+19:24:52 wb_P10.log: BITTI, 269 s
+19:29:11 wb_C10.log: BITTI, 239 s
+19:32:23 wb_P40.log: BITTI, 191 s
+19:34:37 wb_P5.log: BITTI, 326 s
+19:39:30 wb_P5.log: BITTI, 262 s
+19:45:42 wb_P40.log: BITTI, 363 s
+19:49:47 wb_P10.log: BITTI, 245 s
+19:53:59 wb_C10.log: BITTI, 252 s
+22:24:04 geometri_3b.log: BITTI, 30 s
+22:26:04 wb_I3B.log: BITTI, 111 s
+22:28:29 wb_G3B.log: BITTI, 145 s
+22:29:22 wbgor_I3B.log: BITTI, 49 s
+22:30:48 wbgor_I3B.log: BITTI, 62 s
+22:32:24 wbgor_I3B.log: BITTI, 88 s
+22:33:39 wbgor_G3B.log: BITTI, 75 s
+22:34:55 wbgor_C10.log: BITTI, 77 s
+22:36:06 wbgor_P5.log: BITTI, 71 s
+22:38:09 wbgor_I3B.log: BITTI, 89 s
+22:40:25 wbgor_I3B.log: BITTI, 65 s
+22:41:54 wbgor_I3B.log: BITTI, 56 s
+22:43:07 wbgor_I3B.log: BITTI, 58 s
+22:44:39 wbgor_I3B.log: BITTI, 70 s
+22:46:27 wbgor_I3B.log: iletisim penceresi isi durdurdu: Script Error | Tamam | Line:	1
+Char:	0
+Error:	Nesne bu özellik veya yöntemi desteklemiyor
+Code:	800a01b6
+Source:	JavaScript çalışma zamanı hatası
+Script:	WB.PreferenceMgr.OnPreferencesChanged();
+22:46:27 wbgor_I3B.log: kendi baslattigim surec kapatildi: AnsysWBU.exe (34140)
+22:46:27 wbgor_I3B.log: kendi baslattigim surec kapatildi: conhost.exe (31672)
+22:46:27 wbgor_I3B.log: kendi baslattigim surec kapatildi: AnsysFW.exe (33388)
+22:46:27 wbgor_I3B.log: kendi baslattigim surec kapatildi: DSBrowserService.exe (38936)
+22:46:27 wbgor_I3B.log: kendi baslattigim surec kapatildi: apip-standalone-service.exe (5908)
+22:46:27 wbgor_I3B.log: kendi baslattigim surec kapatildi: conhost.exe (18724)
+22:46:27 wbgor_I3B.log: kendi baslattigim surec kapatildi: conhost.exe (31660)
+22:46:27 wbgor_I3B.log: kendi baslattigim surec kapatildi: RunWB2.exe (21556)
+22:46:27 wbgor_I3B.log: PENCERE, 60 s
+22:51:56 wbgor_I3B.log: BITTI, 80 s
+22:54:50 wb_I3B.log: BITTI, 144 s
+23:00:00 wb_G3B.log: BITTI, 310 s
+23:02:12 wbgor_I3B.log: BITTI, 131 s
+23:04:15 wbgor_G3B.log: BITTI, 123 s
+23:06:04 wbgor_C10.log: BITTI, 109 s
+23:07:42 wbgor_P5.log: BITTI, 98 s
+23:09:47 wbgor_G3B.log: BITTI, 93 s
+23:11:19 wbgor_I3B.log: BITTI, 92 s
+23:13:25 wbgor_I3B.log: BITTI, 105 s
+23:14:58 wbgor_G3B.log: BITTI, 93 s
+23:16:23 wbgor_C10.log: BITTI, 86 s

@@ -1,0 +1,12 @@
+buyukluk,ansys_3b,ansys_2b,fark
+merkez_sicaklik_C,933.9105,933.7528,0.1577
+pelet_yuzeyi_sicaklik_C,486.3265,486.3272,-0.0007
+kilif_ici_sicaklik_C,346.7168,346.7170,-0.0002
+kilif_disi_sicaklik_C,319.9449,319.9447,0.0002
+disari_cikan_isi_W,150.0000,150.0000,-0.0000
+pelet_modeli_disari_cikan_isi_W,150.0000,150.0000,-0.0000
+yuzey_cevresel_MPa,531.1871,530.1838,1.0033
+yuzey_eksenel_MPa,523.0760,522.8816,0.1944
+merkez_cevresel_MPa,-374.1666,-373.2653,-0.9013
+merkez_eksenel_MPa,-515.8175,-513.9716,-1.8459
+uc_disa_acilma_um,3.8612,3.8603,0.0009

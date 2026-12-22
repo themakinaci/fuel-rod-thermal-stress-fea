@@ -1,0 +1,19 @@
+durum,pelet_yuzeyi_C,merkez_C,hacim_ortalama_C
+temel,486.3,933.9,695.5
+UO2 iletkenligi -%10,486.3,995.6,722.4
+UO2 iletkenligi +%10,486.3,885.4,674.1
+gaz araligi 3000 W/m2K,612.0,1120.7,849.3
+gaz araligi 10000 W/m2K,426.3,845.4,622.5
+gaz araligi 30000 W/m2K,373.2,767.8,558.1
+kilif iletkenligi -1.9,489.8,938.9,699.7
+kilif iletkenligi +1.9,483.6,929.8,692.2
+su tarafi -%20,491.2,941.1,701.5
+su sicakligi 277 C,463.8,900.6,668.0
+su sicakligi 325 C,510.9,970.2,725.5
+"PNNL iletkenligi, yanma 0 GWd/tU",486.3,938.2,697.6
+"PNNL iletkenligi, yanma 20 GWd/tU",486.3,1070.5,764.8
+"PNNL iletkenligi, yanma 40 GWd/tU",486.3,1173.5,817.4
+"PNNL iletkenligi, yanma 60 GWd/tU",486.3,1260.0,861.3
+MC %2.5,426.8,805.5,609.5
+MC %50,469.9,920.8,680.3
+MC %97.5,598.8,1132.2,840.3

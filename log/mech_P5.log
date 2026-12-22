@@ -1,0 +1,38 @@
+19:36:06 2B davranis: AxiSymmetric
+19:36:06 govdeler: ['pelet']
+19:36:09 ag: 6181 dugum, 2000 eleman, durum Solved
+19:36:09 ag birimi: m
+19:36:10 goruntu asama4c_ag.png
+19:36:10 3. asamadan yuzey sicakligi: 486.3272
+19:36:10 pelet malzemesi: UO2_kT_E200
+19:36:35 isil_4c_Esabit: cozum durumu Done
+19:36:37 ISI isil_4c_Esabit -99.9999999924867 [W] | sicaklik 486.32717895507813 [C] .. 933.75445556640625 [C]
+19:36:40 yapi_4c_Esabit: aktarim Solved
+19:37:03 yapi_4c_Esabit: cozum durumu Done
+19:37:05 yapi_4c_Esabit: cevresel -416553436.27929688 [Pa] .. 586508789.0625 [Pa], ref 20 [C]
+19:37:05 goruntu asama4c_Esabit_cevresel.png
+19:37:06 pelet malzemesi: UO2_kT_ET
+19:37:29 isil_4c: cozum durumu Done
+19:37:31 ISI isil_4c -99.9999999924867 [W] | sicaklik 486.32717895507813 [C] .. 933.75445556640625 [C]
+19:37:34 yapi_4c: aktarim Solved
+19:37:58 yapi_4c: cozum durumu Done
+19:38:00 yapi_4c: cevresel -374128967.28515625 [Pa] .. 543914916.9921875 [Pa], ref 20 [C]
+19:38:00 goruntu asama4c_cevresel.png
+19:38:40 isil_6b: cozum durumu Done
+19:38:42 ISI isil_6b -125.00000000948518 [W] | sicaklik 532.7144775390625 [C] .. 1152.7301025390625 [C]
+19:39:13 yapi_6b: cozum durumu Done
+19:39:14 yapi_6b: cevresel -516088928.22265625 [Pa] .. 737205322.265625 [Pa], ref 20 [C]
+19:39:15 SIM Suppressed | Suppressed | 0
+19:39:15 SIM VisualExpansion | Visual Expansion | 0
+19:39:15 SIM VisualSectors | Number of Sectors | 1
+19:39:15 SIM ExpansionNumRepeat_1 | Num Repeat | 0
+19:39:15 SIM ExpansionType_1 | Type | 0
+19:39:15 SIM ExpansionMethod_1 | Method | 0
+19:39:15 Traceback (most recent call last):
+  File "D:\YakitCubugu_v6\YakitCubugu\is\P5_files\dp0\global\MECH\25750f2f-12ab-41b3-b4b3-e63c22cea83f.py", line 243, in P5
+    for p in y.Properties: log("SIM %s | %s | %s" % (p.Name, p.Caption, p.InternalValue))
+  File "D:\YakitCubugu_v6\YakitCubugu\is\P5_files\dp0\global\MECH\25750f2f-12ab-41b3-b4b3-e63c22cea83f.py", line 10, in log
+    LG.write(time.strftime("%H:%M:%S ") + str(s) if str(s) not in ("BITTI", "HATA") else str(s)); LG.write("\n"); LG.flush()
+UnicodeEncodeError: ('unknown', '\x00', 0, 1, '')
+
+BITTI

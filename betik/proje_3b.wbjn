@@ -1,0 +1,20 @@
+SetScriptVersion(Version="26.1")
+# 3B denetim modelleri. YAKIT_IS: I3B (isi, tam cubuk) ya da G3B (isi + gerilme, pelet). Malzeme islevleri proje.wbjn'den alinir.
+import os, traceback
+exec(open(os.path.join(os.environ["YAKIT_KOK"], "betik", "proje.wbjn")).read().split("\ntry:\n    s = GetTemplate")[0])
+try:
+    s = GetTemplate(TemplateName="Steady-State Thermal", Solver="ANSYS").CreateSystem()
+    ed = s.GetContainer(ComponentName="Engineering Data")
+    malzeme(ed, "UO2_kT_ET", [(r[1], r[2]) for r in oku("uo2_iletkenlik.csv")], [(20, 195.95), (1300, 167.52)])
+    if IS == "I3B":
+        malzeme(ed, "Gaz_5700", "0.47384")
+        malzeme(ed, "Zirkonyum", [(r[1], r[2]) for r in oku("zirkonyum_iletkenlik.csv")])
+    s.GetContainer(ComponentName="Geometry").SetFile(FilePath=os.path.join(KOK, "is", "3b", IS + ".scdocx"))
+    Save(FilePath=os.path.join(KOK, "is", "3b", IS + ".wbpj"), Overwrite=True)
+    mo = s.GetContainer(ComponentName="Model")
+    mo.Edit(Interactive=False); log("Model acildi")
+    mo.SendCommand(Language="Python", Command=open(os.path.join(KOK, "betik", "mech_3b.py")).read())
+    log("Mechanical betigi bitti")
+    mo.Exit(); Save(Overwrite=True); log("BITTI")
+except:
+    log(traceback.format_exc()); log("HATA")

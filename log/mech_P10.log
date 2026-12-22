@@ -1,0 +1,29 @@
+19:46:42 2B davranis: AxiSymmetric
+19:46:42 govdeler: ['pelet']
+19:46:42 pelet malzemesi: UO2_k3_E200
+19:46:46 ag: 821 dugum, 250 eleman, durum Solved
+19:47:09 asama1_04: cozum durumu Done
+19:47:10 ISI asama1_04 -199.99999998502096 [W] | sicaklik 426.85000610351563 [C] .. 957.366455078125 [C]
+19:47:12 ag: 3141 dugum, 1000 eleman, durum Solved
+19:47:37 asama1_02: cozum durumu Done
+19:47:39 ISI asama1_02 -199.9999999850159 [W] | sicaklik 426.85000610351563 [C] .. 957.366455078125 [C]
+19:47:42 ag: 12281 dugum, 4000 eleman, durum Solved
+19:48:06 asama1_01: cozum durumu Done
+19:48:07 ISI asama1_01 -199.99999998501383 [W] | sicaklik 426.85000610351563 [C] .. 957.366455078125 [C]
+19:48:07 ag birimi: m
+19:48:07 goruntu asama1_ag.png
+19:48:08 goruntu asama1_sicaklik.png
+19:48:08 pelet malzemesi: UO2_kT_E200
+19:48:11 ag: 821 dugum, 250 eleman, durum Solved
+19:48:32 asama2_04: cozum durumu Done
+19:48:34 ISI asama2_04 -199.99999997871581 [W] | sicaklik 426.85000610351563 [C] .. 846.658935546875 [C]
+19:48:37 ag: 3141 dugum, 1000 eleman, durum Solved
+19:49:00 asama2_02: cozum durumu Done
+19:49:02 ISI asama2_02 -199.99999998261958 [W] | sicaklik 426.85000610351563 [C] .. 846.23358154296875 [C]
+19:49:05 ag: 12281 dugum, 4000 eleman, durum Solved
+19:49:29 asama2_01: cozum durumu Done
+19:49:31 ISI asama2_01 -199.99999998498657 [W] | sicaklik 426.85000610351563 [C] .. 846.1162109375 [C]
+19:49:31 ag birimi: m
+19:49:31 goruntu asama2_ag.png
+19:49:31 goruntu asama2_sicaklik.png
+BITTI

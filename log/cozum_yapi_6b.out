@@ -1,0 +1,3132 @@
+
+ Ansys Mechanical Enterprise Academic Student      
+
+
+ *------------------------------------------------------------------*
+ |                                                                  |
+ |   W E L C O M E   T O   T H E   A N S Y S (R)  P R O G R A M     |
+ |                                                                  |
+ *------------------------------------------------------------------*
+
+
+
+
+ ***************************************************************
+ *         ANSYS MAPDL 2026 R1          LEGAL NOTICES          *
+ ***************************************************************
+ *                                                             *
+ * Copyright (c) 2026 Synopsys, Inc. and ANSYS, Inc.           *
+ * All rights reserved.                                        *
+ * Unauthorized use, distribution or duplication is            *
+ * prohibited.                                                 *
+ *                                                             *
+ * Ansys is a registered trademark of Ansys, Inc. or its       *
+ * subsidiaries in the United States or other countries.       *
+ * See the Ansys, Inc. online documentation or the Ansys, Inc. *
+ * documentation CD or online help for the complete Legal      *
+ * Notice.                                                     *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * THIS ANSYS SOFTWARE PRODUCT AND PROGRAM DOCUMENTATION       *
+ * INCLUDE TRADE SECRETS AND CONFIDENTIAL AND PROPRIETARY      *
+ * PRODUCTS OF ANSYS, INC., ITS SUBSIDIARIES, OR LICENSORS.    *
+ * The software products and documentation are furnished by    *
+ * Ansys, Inc. or its subsidiaries under a software license    *
+ * agreement that contains provisions concerning               *
+ * non-disclosure, copying, length and nature of use,          *
+ * compliance with exporting laws, warranties, disclaimers,    *
+ * limitations of liability, and remedies, and other           *
+ * provisions.  The software products and documentation may be *
+ * used, disclosed, transferred, or copied only in accordance  *
+ * with the terms and conditions of that software license      *
+ * agreement.                                                  *
+ *                                                             *
+ * Ansys, Inc. is a UL registered                              *
+ * ISO 9001:2015 company.                                      *
+ *                                                             *
+ ***************************************************************
+ *                                                             *
+ * This product is subject to U.S. laws governing export and   *
+ * re-export.                                                  *
+ *                                                             *
+ * For U.S. Government users, except as specifically granted   *
+ * by the Ansys, Inc. software license agreement, the use,     *
+ * duplication, or disclosure by the United States Government  *
+ * is subject to restrictions stated in the Ansys, Inc.        *
+ * software license agreement and FAR 12.212 (for non-DOD      *
+ * licenses).                                                  *
+ *                                                             *
+ ***************************************************************
+
+ 2026 R1 
+     
+ Point Releases and Patches installed:   
+     
+ Ansys, Inc. License Manager 2026 R1 
+ Discovery (full install) 2026 R1
+ Core WB Files 2026 R1   
+ optiSLang Core UI 2026 R1   
+ CFX (includes CFD-Post) 2026 R1 
+ Chemkin 2026 R1 
+ EnSight 2026 R1 
+ FENSAP-ICE 2026 R1  
+ Fluent (includes CFD-Post) 2026 R1  
+ Polyflow (includes CFD-Post) 2026 R1
+ Forte (includes EnSight) 2026 R1
+ Rocky 2026 R1   
+ TurboGrid 2026 R1   
+ ACIS Geometry Interface 2026 R1 
+ AutoCAD Geometry Interface 2026 R1  
+ Catia, Version 4 Geometry Interface 2026 R1 
+ Catia, Version 5 Geometry Interface 2026 R1 
+ Catia, Version 6 Geometry Interface 2026 R1 
+ Creo Elements/Direct Modeling Geometry Interface 2026 R1
+ Creo Parametric Geometry Interface 2026 R1  
+ Inventor Geometry Interface 2026 R1 
+ JTOpen Geometry Interface 2026 R1   
+ NX Geometry Interface 2026 R1   
+ Parasolid Geometry Interface  2026 R1   
+ Solid Edge Geometry Interface 2026 R1   
+ SOLIDWORKS Geometry Interface 2026 R1   
+ Speos 2026 R1   
+ SpaceClaim 2026 R1  
+ Speos RPC 2026 R1   
+ Zemax OpticStudio 2026 R1   
+ Dynamic Reporting 2026 R1   
+ Aqwa 2026 R1
+ Autodyn 2026 R1 
+ Material Calibration App 2026 R1
+ Mechanical Products 2026 R1 
+ Motion 2026 R1  
+ Academic Student 2026 R1
+
+
+          *****  MAPDL COMMAND LINE ARGUMENTS  *****
+  BATCH MODE REQUESTED (-b)    = NOLIST
+  INPUT FILE COPY MODE (-c)    = COPY
+  DISTRIBUTED MEMORY PARALLEL REQUESTED
+       4 PARALLEL PROCESSES REQUESTED WITH SINGLE THREAD PER PROCESS
+    TOTAL OF     4 CORES REQUESTED
+  INPUT FILE NAME              = D:\YakitCubugu_v6\YakitCubugu\is\_ProjectScratch\Scr3FB8\dummy.dat
+  OUTPUT FILE NAME             = D:\YakitCubugu_v6\YakitCubugu\is\_ProjectScratch\Scr3FB8\solve.out
+  START-UP FILE MODE           = NOREAD
+  STOP FILE MODE               = NOREAD
+
+ RELEASE= 2026 R1              BUILD= 26.1      UP20260202   VERSION=WINDOWS x64 
+ CURRENT JOBNAME=file0  19:38:52  DEC 22, 2026  Elapsed Time=       0.047
+
+
+ PARAMETER _DS_PROGRESS =     999.0000000    
+
+ /INPUT FILE= ds.dat  LINE=       0
+
+
+
+ *** NOTE ***                            ELAPSED TIME =       4.861   TIME= 19:38:52
+ The /CONFIG,NOELDB command is not valid in a distributed memory         
+ parallel solution.  Command is ignored.                                 
+
+ *GET  _WALLSTRT  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.135595653E-02
+
+ TITLE= 
+ P5--Yapi yapi_6b                                                              
+
+  ACT Extensions:
+      LSDYNA, 2026.1
+      5f463412-bd3e-484b-87e7-cbc0a665e474, wbex
+      ANSYSMotion, 2026.1
+      20180725-3f81-49eb-9f31-41364844c769, wbex
+
+ SET PARAMETER DIMENSIONS ON  _WB_PROJECTSCRATCH_DIR
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_PROJECTSCRATCH_DIR(1) = D:\YakitCubugu_v6\YakitCubugu\is\_ProjectScratch\Scr3FB8\
+
+ SET PARAMETER DIMENSIONS ON  _WB_SOLVERFILES_DIR
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_SOLVERFILES_DIR(1) = D:\YakitCubugu_v6\YakitCubugu\is\P5_files\dp0\SYS-3\MECH\
+
+ SET PARAMETER DIMENSIONS ON  _WB_USERFILES_DIR
+  TYPE=STRI  DIMENSIONS=      248        1        1
+
+ PARAMETER _WB_USERFILES_DIR(1) = D:\YakitCubugu_v6\YakitCubugu\is\P5_files\user_files\
+ --- Data in consistent NMM units. See Solving Units in the help system for more
+
+ MPA UNITS SPECIFIED FOR INTERNAL    
+  LENGTH      = MILLIMETERS (mm)
+  MASS        = TONNE (Mg)
+  TIME        = SECONDS (sec)
+  TEMPERATURE = CELSIUS (C)
+  TOFFSET     = 273.0
+  FORCE       = NEWTON (N)
+  HEAT        = MILLIJOULES (mJ)
+
+ INPUT  UNITS ARE ALSO SET TO MPA 
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:52  DEC 22, 2026 Elapsed Time=      4.882
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+          ***** MAPDL ANALYSIS DEFINITION (PREP7) *****
+ *********** Send User Defined Coordinate System(s) ***********
+ *********** Nodes for the whole assembly ***********
+ *********** Elements for Body 1 'SYS\pelet' ***********
+ *********** Set Reference Temperature ***********
+ *********** Send Materials ***********
+ ******* Constant Zero Displacement X *******
+ ******* Constant Zero Displacement Y *******
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =         4.895
+
+
+ --- Number of total nodes = 6181
+ --- Number of contact elements = 0
+ --- Number of spring elements = 0
+ --- Number of bearing elements = 0
+ --- Number of solid elements = 2000
+ --- Number of condensed parts = 0
+ --- Number of total elements = 2000
+
+ *GET  _WALLBSOL  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.135988878E-02
+ ****************************************************************************
+ *************************    SOLUTION       ********************************
+ ****************************************************************************
+
+ *****  MAPDL SOLUTION ROUTINE  *****
+
+
+ PERFORM A STATIC ANALYSIS
+  THIS WILL BE A NEW ANALYSIS
+
+ PARAMETER _THICKRATIO =     0.000000000    
+
+ USE SPARSE MATRIX DIRECT SOLVER
+
+ CONTACT INFORMATION PRINTOUT LEVEL       1
+
+ CHECK INITIAL OPEN/CLOSED STATUS OF SELECTED CONTACT ELEMENTS
+      AND LIST DETAILED CONTACT PAIR INFORMATION
+
+ SPLIT CONTACT SURFACES AT SOLVE PHASE
+
+    NUMBER OF SPLITTING TBD BY PROGRAM
+
+ DO NOT COMBINE ELEMENT MATRIX FILES (.emat) AFTER DISTRIBUTED PARALLEL SOLUTION
+
+ DO NOT COMBINE ELEMENT SAVE DATA FILES (.esav) AFTER DISTRIBUTED PARALLEL SOLUTION
+
+ NLDIAG: Nonlinear diagnostics CONT option is set to ON. 
+         Writing frequency : each ITERATION.
+
+ DO NOT SAVE ANY RESTART FILES AT ALL
+ ****************************************************
+ ******************* SOLVE FOR LS 1 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  1.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=     1  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=     1  SUBSTEP=     1  TIME=  1.00000    
+
+ *GET  ANSINTER_  FROM  ACTI  ITEM=INT        VALUE=  0.00000000    
+
+ *IF  ANSINTER_  ( =   0.00000     )  NE  
+      0  ( =   0.00000     )  THEN    
+
+ *ENDIF
+
+ *** NOTE ***                            ELAPSED TIME =       4.962   TIME= 19:38:52
+ The automatic domain decomposition logic has selected the MESH domain   
+ decomposition method with 4 processes per solution.                     
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** WARNING ***                         ELAPSED TIME =       4.965   TIME= 19:38:52
+ Element shape checking is currently inactive.  Issue SHPP,ON or         
+ SHPP,WARN to reactivate, if desired.                                    
+
+ *** NOTE ***                            ELAPSED TIME =       4.968   TIME= 19:38:52
+ Axisymmetric elements are present.  The nodal loads input with the F    
+ commands and the reaction forces are on a full circle basis.  This      
+ differs from the pre-MAPDL 5.0 interpretation.                          
+
+ *** NOTE ***                            ELAPSED TIME =       4.968   TIME= 19:38:52
+ The model data was checked and warning messages were found.             
+  Please review output or errors file (                                  
+ D:\YakitCubugu_v6\YakitCubugu\is\_ProjectScratch\Scr3FB8\file0.err )    
+ for these warning messages.                                             
+
+ *** SELECTION OF ELEMENT TECHNOLOGIES FOR APPLICABLE ELEMENTS ***
+      --- GIVE SUGGESTIONS AND RESET THE KEY OPTIONS ---
+
+ ELEMENT TYPE         1 IS PLANE183 WITH AXISYMMETRIC OPTION. IT IS NOT ASSOCIATED
+ WITH FULLY INCOMPRESSIBLE HYPERELASTIC MATERIALS. NO SUGGESTION IS AVAILABLE
+ AND NO RESETTING IS NEEDED.
+
+
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:52  DEC 22, 2026 Elapsed Time=      4.969
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                       S O L U T I O N   O P T I O N S
+
+   PROBLEM DIMENSIONALITY. . . . . . . . . . . . .AXISYMMETRIC         
+   DEGREES OF FREEDOM. . . . . . UX   UY  
+   ANALYSIS TYPE . . . . . . . . . . . . . . . . .STATIC (STEADY-STATE)
+   OFFSET TEMPERATURE FROM ABSOLUTE ZERO . . . . .  273.15    
+   EQUATION SOLVER OPTION. . . . . . . . . . . . .SPARSE             
+   GLOBALLY ASSEMBLED MATRIX . . . . . . . . . . .SYMMETRIC  
+
+ *** NOTE ***                            ELAPSED TIME =       4.971   TIME= 19:38:52
+ Property KXX of material 1 is defined over a temperature range from     
+ 26.85 to 2826.85 which does not include the uniform temperature (20).   
+ Change either temperature range or the uniform temperature.  Checking   
+ for this condition discontinues.                                        
+
+ *** NOTE ***                            ELAPSED TIME =       4.971   TIME= 19:38:52
+ The conditions for direct assembly have been met.  No .emat or .erot    
+ files will be produced.                                                 
+
+  
+  
+     D I S T R I B U T E D   D O M A I N   D E C O M P O S E R
+  
+  ...Number of elements: 2000
+  ...Number of nodes:    6181
+  ...Decompose to 4 CPU domains
+  ...Element load balance ratio =     1.000
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     1
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  1.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+
+ Range of element maximum matrix coefficients in global coordinates
+ Maximum = 12679261.5 at element 1951.                                   
+ Minimum = 233884.673 at element 5.                                      
+
+   *** ELEMENT MATRIX FORMULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1      2000  PLANE183          0.1246   0.000062316
+ Elapsed Time at end of element matrix formulation = 5.088176.           
+
+ DISTRIBUTED SPARSE MATRIX DIRECT SOLVER.
+  Number of equations =       12180,    Maximum wavefront =     40
+
+
+  Memory allocated on only this MPI rank (rank     0)
+  -------------------------------------------------------------------
+  Equation solver memory allocated                     =     5.663 MB
+  Equation solver memory required for in-core mode     =     5.448 MB
+  Equation solver memory required for out-of-core mode =     3.472 MB
+  Total (solver and non-solver) memory allocated       =   396.160 MB
+
+
+  Total memory summed across all MPI ranks on this machines
+  -------------------------------------------------------------------
+  Equation solver memory allocated                     =    21.930 MB
+  Equation solver memory required for in-core mode     =    21.096 MB
+  Equation solver memory required for out-of-core mode =    13.602 MB
+  Total (solver and non-solver) memory allocated       =   741.985 MB
+
+ *** NOTE ***                            ELAPSED TIME =       5.131   TIME= 19:38:52
+ The Distributed Sparse Matrix Solver is currently running in the        
+ in-core memory mode.  This memory mode uses the most amount of memory   
+ in order to avoid using the hard drive as much as possible, which most  
+ often results in the fastest solution time.  This mode is recommended   
+ if enough physical memory is present to accommodate all of the solver   
+ data.                                                                   
+ curEqn=   3090  totEqn=   3090 Job CP sec=      0.594
+      Factor Done= 100% Factor Wall sec=      0.013 rate=       2.7 GFlops
+ Distributed sparse solver maximum pivot= 24366932.7 at node 4663 UX.    
+ Distributed sparse solver minimum pivot= 21285.6772 at node 1955 UY.    
+ Distributed sparse solver minimum pivot in absolute value= 21285.6772   
+ at node 1955 UY.                                                        
+
+   *** ELEMENT RESULT CALCULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1      2000  PLANE183          0.0617   0.000030826
+
+   *** NODAL LOAD CALCULATION TIMES
+     TYPE    NUMBER     ENAME   TOTAL ELAPSED   AVG ELAPSED
+
+        1      2000  PLANE183          0.0150   0.000007486
+ *** LOAD STEP     1   SUBSTEP     1  COMPLETED.    CUM ITER =      1
+ *** TIME =   1.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+
+
+ *** MAPDL BINARY FILE STATISTICS
+  BUFFER SIZE USED= 16384
+        0.875 MB WRITTEN ON ASSEMBLED MATRIX FILE: file0.full
+        0.688 MB WRITTEN ON RESULTS FILE: file0.rst
+ *************** Write FE CONNECTORS *********
+
+ WRITE OUT CONSTRAINT EQUATIONS TO FILE= file.ce                                                                                                                                                                                                                                                             
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 1 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 2 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  2.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=     2  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=     2  SUBSTEP=     1  TIME=  2.00000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:52  DEC 22, 2026 Elapsed Time=      5.291
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     2
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  2.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP     2   SUBSTEP     1  COMPLETED.    CUM ITER =      2
+ *** TIME =   2.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 2 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 3 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  3.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=     3  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=     3  SUBSTEP=     1  TIME=  3.00000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:52  DEC 22, 2026 Elapsed Time=      5.494
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     3
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  3.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP     3   SUBSTEP     1  COMPLETED.    CUM ITER =      3
+ *** TIME =   3.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 3 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 4 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  4.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=     4  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=     4  SUBSTEP=     1  TIME=  4.00000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:53  DEC 22, 2026 Elapsed Time=      5.685
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     4
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  4.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP     4   SUBSTEP     1  COMPLETED.    CUM ITER =      4
+ *** TIME =   4.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 4 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 5 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  5.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=     5  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=     5  SUBSTEP=     1  TIME=  5.00000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:53  DEC 22, 2026 Elapsed Time=      5.884
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     5
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  5.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP     5   SUBSTEP     1  COMPLETED.    CUM ITER =      5
+ *** TIME =   5.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 5 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 6 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  6.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=     6  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=     6  SUBSTEP=     1  TIME=  6.00000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:53  DEC 22, 2026 Elapsed Time=      6.100
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     6
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  6.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP     6   SUBSTEP     1  COMPLETED.    CUM ITER =      6
+ *** TIME =   6.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 6 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 7 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  7.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=     7  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=     7  SUBSTEP=     1  TIME=  7.00000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:53  DEC 22, 2026 Elapsed Time=      6.285
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     7
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  7.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP     7   SUBSTEP     1  COMPLETED.    CUM ITER =      7
+ *** TIME =   7.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 7 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 8 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  8.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=     8  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=     8  SUBSTEP=     1  TIME=  8.00000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:53  DEC 22, 2026 Elapsed Time=      6.468
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     8
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  8.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP     8   SUBSTEP     1  COMPLETED.    CUM ITER =      8
+ *** TIME =   8.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 8 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 9 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  9.0000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=     9  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=     9  SUBSTEP=     1  TIME=  9.00000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:54  DEC 22, 2026 Elapsed Time=      6.641
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .     9
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  9.0000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP     9   SUBSTEP     1  COMPLETED.    CUM ITER =      9
+ *** TIME =   9.00000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 9 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 10 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  10.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    10  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    10  SUBSTEP=     1  TIME=  10.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:54  DEC 22, 2026 Elapsed Time=      6.826
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    10
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  10.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    10   SUBSTEP     1  COMPLETED.    CUM ITER =     10
+ *** TIME =   10.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 10 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 11 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  11.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    11  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    11  SUBSTEP=     1  TIME=  11.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:54  DEC 22, 2026 Elapsed Time=      6.999
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    11
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  11.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    11   SUBSTEP     1  COMPLETED.    CUM ITER =     11
+ *** TIME =   11.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 11 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 12 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  12.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    12  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    12  SUBSTEP=     1  TIME=  12.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:54  DEC 22, 2026 Elapsed Time=      7.168
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    12
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  12.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    12   SUBSTEP     1  COMPLETED.    CUM ITER =     12
+ *** TIME =   12.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 12 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 13 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  13.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    13  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    13  SUBSTEP=     1  TIME=  13.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:54  DEC 22, 2026 Elapsed Time=      7.338
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    13
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  13.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    13   SUBSTEP     1  COMPLETED.    CUM ITER =     13
+ *** TIME =   13.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 13 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 14 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  14.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    14  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    14  SUBSTEP=     1  TIME=  14.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:55  DEC 22, 2026 Elapsed Time=      7.527
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    14
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  14.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    14   SUBSTEP     1  COMPLETED.    CUM ITER =     14
+ *** TIME =   14.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 14 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 15 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  15.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    15  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    15  SUBSTEP=     1  TIME=  15.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:55  DEC 22, 2026 Elapsed Time=      7.718
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    15
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  15.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    15   SUBSTEP     1  COMPLETED.    CUM ITER =     15
+ *** TIME =   15.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 15 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 16 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  16.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    16  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    16  SUBSTEP=     1  TIME=  16.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:55  DEC 22, 2026 Elapsed Time=      7.887
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    16
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  16.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    16   SUBSTEP     1  COMPLETED.    CUM ITER =     16
+ *** TIME =   16.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 16 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 17 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  17.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    17  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    17  SUBSTEP=     1  TIME=  17.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:55  DEC 22, 2026 Elapsed Time=      8.073
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    17
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  17.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    17   SUBSTEP     1  COMPLETED.    CUM ITER =     17
+ *** TIME =   17.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 17 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 18 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  18.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    18  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    18  SUBSTEP=     1  TIME=  18.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:55  DEC 22, 2026 Elapsed Time=      8.259
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    18
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  18.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    18   SUBSTEP     1  COMPLETED.    CUM ITER =     18
+ *** TIME =   18.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 18 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 19 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  19.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    19  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    19  SUBSTEP=     1  TIME=  19.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:55  DEC 22, 2026 Elapsed Time=      8.448
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    19
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  19.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    19   SUBSTEP     1  COMPLETED.    CUM ITER =     19
+ *** TIME =   19.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 19 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 20 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  20.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    20  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    20  SUBSTEP=     1  TIME=  20.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:56  DEC 22, 2026 Elapsed Time=      8.635
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    20
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  20.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    20   SUBSTEP     1  COMPLETED.    CUM ITER =     20
+ *** TIME =   20.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 20 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 21 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  21.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    21  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    21  SUBSTEP=     1  TIME=  21.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:56  DEC 22, 2026 Elapsed Time=      8.804
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    21
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  21.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    21   SUBSTEP     1  COMPLETED.    CUM ITER =     21
+ *** TIME =   21.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 21 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 22 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  22.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    22  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    22  SUBSTEP=     1  TIME=  22.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:56  DEC 22, 2026 Elapsed Time=      8.997
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    22
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  22.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    22   SUBSTEP     1  COMPLETED.    CUM ITER =     22
+ *** TIME =   22.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 22 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 23 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  23.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    23  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    23  SUBSTEP=     1  TIME=  23.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:56  DEC 22, 2026 Elapsed Time=      9.204
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    23
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  23.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    23   SUBSTEP     1  COMPLETED.    CUM ITER =     23
+ *** TIME =   23.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 23 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 24 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  24.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    24  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    24  SUBSTEP=     1  TIME=  24.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:56  DEC 22, 2026 Elapsed Time=      9.389
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    24
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  24.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    24   SUBSTEP     1  COMPLETED.    CUM ITER =     24
+ *** TIME =   24.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 24 *************
+ ****************************************************
+ ******************* SOLVE FOR LS 25 OF 25 ****************
+
+ PRINTOUT RESUMED BY /GOP
+
+ USE       1 SUBSTEPS INITIALLY THIS LOAD STEP FOR ALL  DEGREES OF FREEDOM
+ FOR AUTOMATIC TIME STEPPING:
+   USE      1 SUBSTEPS AS A MAXIMUM
+   USE      1 SUBSTEPS AS A MINIMUM
+
+ TIME=  25.000    
+
+ ERASE THE CURRENT DATABASE OUTPUT CONTROL TABLE.
+
+
+ WRITE ALL  ITEMS TO THE DATABASE WITH A FREQUENCY OF NONE
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE NSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE RSOL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EANG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE ETMP ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE VENG ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE STRS ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPEL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE EPPL ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ WRITE CONT ITEMS TO THE DATABASE WITH A FREQUENCY OF ALL 
+   FOR ALL APPLICABLE ENTITIES
+
+ READ SOLUTION RESULTS DATA ( TEMP ) FROM LOAD STEP=    25  SUBSTEP=     0
+ TIME=  0.00000      ON FILE= D:\YakitCubugu_v6\YakitCubugu\is\isil_cok_adim.rth                                                                                                                                                                                                                  
+ APPLY TEMPERATURES AS BODY FORCE LOAD.
+
+ TEMPERATURES AT      6181 SELECTED NODES WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL131/SHELL132) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SOLID278/SOLID279) WERE STORED.
+ TEMPERATURES AT         0 SELECTED ELEMENTS (SHELL294) WERE STORED.
+ READ FROM LOAD STEP=    25  SUBSTEP=     1  TIME=  25.0000    
+
+ *****  MAPDL SOLVE    COMMAND  *****
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:57  DEC 22, 2026 Elapsed Time=      9.575
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+                      L O A D   S T E P   O P T I O N S
+
+   LOAD STEP NUMBER. . . . . . . . . . . . . . . .    25
+   TIME AT END OF THE LOAD STEP. . . . . . . . . .  25.000    
+   NUMBER OF SUBSTEPS. . . . . . . . . . . . . . .     1
+   STEP CHANGE BOUNDARY CONDITIONS . . . . . . . .    NO
+   PRINT OUTPUT CONTROLS . . . . . . . . . . . . .NO PRINTOUT
+   DATABASE OUTPUT CONTROLS
+      ITEM     FREQUENCY   COMPONENT
+       ALL       NONE               
+      NSOL        ALL               
+      RSOL        ALL               
+      EANG        ALL               
+      ETMP        ALL               
+      VENG        ALL               
+      STRS        ALL               
+      EPEL        ALL               
+      EPPL        ALL               
+      CONT        ALL               
+
+
+ SOLUTION MONITORING INFO IS WRITTEN TO FILE= file.mntr                                                                                                                                                                                                                                                           
+
+ *** LOAD STEP    25   SUBSTEP     1  COMPLETED.    CUM ITER =     25
+ *** TIME =   25.0000         TIME INC =   1.00000      NEW TRIANG MATRIX
+ ****************************************************
+ *************** FINISHED SOLVE FOR LS 25 *************
+
+ FINISH SOLUTION PROCESSING
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =         9.771
+
+
+
+ *GET  _WALLASOL  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.271415433E-02
+
+ PRINTOUT RESUMED BY /GOP
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Student      
+ 01055371  VERSION=WINDOWS x64   19:38:57  DEC 22, 2026 Elapsed Time=      9.774
+
+ P5--Yapi yapi_6b                                                              
+
+
+
+          ***** MAPDL RESULTS INTERPRETATION (POST1) *****
+
+ *** NOTE ***                            ELAPSED TIME =       9.774   TIME= 19:38:57
+ Reading results into the database (SET command) will update the current 
+ displacement and force boundary conditions in the database with the     
+ values from the results file for that load set.  Note that any          
+ subsequent solutions will use these values unless action is taken to    
+ either SAVE the current values or not overwrite them (/EXIT,NOSAVE).    
+ You have already entered the general postprocessor (POST1).             
+
+ Use Full element graphics for all elements
+
+ SELECT ALL ENTITIES OF TYPE= ALL  AND BELOW
+
+ *GET  NMX       FROM  NODE  ITEM=NUM  MAXD  VALUE=  6181.00000     
+
+ SET PARAMETER DIMENSIONS ON  NID TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ SET PARAMETER DIMENSIONS ON  MSK TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ SET PARAMETER DIMENSIONS ON  KOX TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ SET PARAMETER DIMENSIONS ON  KOY TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ SET PARAMETER DIMENSIONS ON  DTE TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ SET PARAMETER DIMENSIONS ON  DSX TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ SET PARAMETER DIMENSIONS ON  DSY TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ SET PARAMETER DIMENSIONS ON  DSZ TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ SET PARAMETER DIMENSIONS ON  DUX TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ SET PARAMETER DIMENSIONS ON  DUY TYPE=ARRA  DIMENSIONS=  6181     1     1
+
+ VECTOR FILL OPERATION  *VFILL  
+  NID(1) = RAMP
+ VECTOR LENGTH=    6181
+ INITIAL VALUE=  1.0000      STEP INCREMENT=  1.0000    
+
+ VECTOR GET OPERATION  MSK(1)  VECTOR LENGTH=    6181
+ NAME= NODE         1  NSEL      
+
+ VECTOR GET OPERATION  KOX(1)  VECTOR LENGTH=    6181
+ NAME= NODE         1  LOC   X   
+
+ VECTOR GET OPERATION  KOY(1)  VECTOR LENGTH=    6181
+ NAME= NODE         1  LOC   Y   
+
+ OPENED FILE= sonuc.txt FOR COMMAND FILE DATA 
+
+
+ *DO LOOP ON PARAMETER= II FROM  1.0000     TO  25.000     BY  1.0000    
+
+
+ USE LOAD STEP     1  SUBSTEP  LAST    FOR LOAD CASE 0 
+
+ SET COMMAND GOT LOAD STEP=     1  SUBSTEP=     1  CUMULATIVE ITERATION=     1
+   TIME/FREQUENCY=  1.0000    
+ TITLE= P5--Yapi yapi_6b                                                        
+
+ VECTOR GET OPERATION  DTE(1)  VECTOR LENGTH=    6181
+ NAME= NODE         1  BFE   TEMP
+
+ VECTOR GET OPERATION  DSX(1)  VECTOR LENGTH=    6181
+ NAME= NODE         1  S     X   
+
+ *** WARNING ***                         ELAPSED TIME =       9.802   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ VECTOR GET OPERATION  DSY(1)  VECTOR LENGTH=    6181
+ NAME= NODE         1  S     Y   
+
+ *** WARNING ***                         ELAPSED TIME =       9.803   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ VECTOR GET OPERATION  DSZ(1)  VECTOR LENGTH=    6181
+ NAME= NODE         1  S     Z   
+
+ *** WARNING ***                         ELAPSED TIME =       9.803   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ VECTOR GET OPERATION  DUX(1)  VECTOR LENGTH=    6181
+ NAME= NODE         1  U     X   
+
+ VECTOR GET OPERATION  DUY(1)  VECTOR LENGTH=    6181
+ NAME= NODE         1  U     Y   
+
+ SET MASK VECTOR TO  MSK(1:6181)
+
+ *ENDDO  INDEX= II                              
+
+ *** WARNING ***                         ELAPSED TIME =       9.843   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.844   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.844   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.884   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.885   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.885   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.922   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.922   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.923   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.960   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.960   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =       9.960   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.000   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.001   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.001   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.037   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.037   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.038   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.075   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.075   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.075   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.111   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.112   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.113   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.154   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.154   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.154   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.195   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.195   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.197   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.234   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.234   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.235   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.270   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.271   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.271   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.306   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.306   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.306   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.340   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.341   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.341   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.376   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.376   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.376   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.415   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.416   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.416   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.453   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.454   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.454   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.488   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.489   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.489   TIME= 19:38:57
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.523   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.523   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.524   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.557   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.558   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.558   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.592   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.592   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.592   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.626   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.626   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.627   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.662   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.663   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.664   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.701   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.701   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+ *** WARNING ***                         ELAPSED TIME =      10.702   TIME= 19:38:58
+ Some entities requested in the *VGET were undefined.                    
+
+  COMMAND FILE CLOSED 
+
+
+ Set Encoding of XML File to:ISO-8859-1
+
+ Set Output of XML File to:
+     PARM,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,     ,
+         ,     ,     ,     ,     ,     ,     ,
+
+ DATABASE WRITTEN ON FILE  parm.xml                                                                                                                                                                                                                                                            
+
+ EXIT THE MAPDL POST1 DATABASE PROCESSOR
+
+
+ ***** ROUTINE COMPLETED *****  ELAPSED TIME =        10.758
+
+
+
+ PRINTOUT RESUMED BY /GOP
+
+ *GET  _WALLDONE  FROM  ACTI  ITEM=TIME WALL  VALUE= 0.298848792E-02
+
+ PARAMETER _PREPTIME =    0.1415610000E-01
+
+ PARAMETER _SOLVTIME =     4.875356000    
+
+ PARAMETER _POSTTIME =    0.9876009000    
+
+ PARAMETER _TOTALTIM =     5.877113000    
+
+ *GET  _DLBRATIO  FROM  ACTI  ITEM=SOLU DLBR  VALUE=  1.00000000    
+
+ *GET  _COMBTIME  FROM  ACTI  ITEM=SOLU COMB  VALUE= 0.523195000E-01
+
+ *GET  _SSMODE   FROM  ACTI  ITEM=SOLU SSMM  VALUE=  2.00000000    
+
+ *GET  _NDOFS    FROM  ACTI  ITEM=SOLU NDOF  VALUE=  12180.0000    
+
+ *GET  _SOL_END_TIME  FROM  ACTI  ITEM=SET  TIME  VALUE=  25.0000000    
+
+ *IF  _sol_end_time  ( =   25.0000     )  EQ  
+      25.000000  ( =   25.0000     )  THEN    
+
+ /FCLEAN COMMAND REMOVING ALL LOCAL FILES
+
+ *ENDIF
+ --- Total number of nodes = 6181
+ --- Total number of elements = 2000
+ --- Element load balance ratio = 1
+ --- Time to combine distributed files = 5.23195E-02
+ --- Sparse memory mode = 2
+ --- Number of DOF = 12180
+
+ EXIT MAPDL WITHOUT SAVING DATABASE
+
+
+ NUMBER OF WARNING MESSAGES ENCOUNTERED=         76
+ NUMBER OF ERROR   MESSAGES ENCOUNTERED=          0
+
++--------------------- M A P D L   S T A T I S T I C S ------------------------+
+
+Release: 2026 R1            Build: 26.1       Update: UP20260202   Platform: WINDOWS x64 
+Date Run: 12/22/2026   Time: 19:39     Process ID: 29484
+Operating System: Windows 11  (Build: 26300)
+
+Processor Model: 12th Gen Intel(R) Core(TM) i5-12400F
+
+Compiler: Intel(R) Fortran Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) C/C++ Compiler Classic Version 2021.9  (Build: 20230302)
+          Intel(R) oneAPI Math Kernel Library Version 2024.2.3-Product Build 20250403
+
+Number of machines requested            :    1
+Total number of cores available         :   12
+Number of physical cores available      :    6
+Number of processes requested           :    4
+Number of threads per process requested :    1
+Total number of cores requested         :    4 (Distributed Memory Parallel)               
+MPI Type: INTELMPI
+MPI Version: Intel(R) MPI Library 2021.16 for Windows* OS
+
+
+GPU Acceleration: Not Requested
+
+Job Name: file0
+Input File: dummy.dat
+
+  Core                Machine Name   Working Directory
+ -----------------------------------------------------
+     0             <bilgisayar>   D:\YakitCubugu_v6\YakitCubugu\is\_ProjectScratch\Scr3FB8
+     1             <bilgisayar>   D:\YakitCubugu_v6\YakitCubugu\is\_ProjectScratch\Scr3FB8
+     2             <bilgisayar>   D:\YakitCubugu_v6\YakitCubugu\is\_ProjectScratch\Scr3FB8
+     3             <bilgisayar>   D:\YakitCubugu_v6\YakitCubugu\is\_ProjectScratch\Scr3FB8
+ 
+Latency time from master to core     1 =    2.633 microseconds
+Latency time from master to core     2 =    2.043 microseconds
+Latency time from master to core     3 =    3.025 microseconds
+ 
+Communication speed from master to core     1 =  4985.51 MB/sec
+Communication speed from master to core     2 =  4760.01 MB/sec
+Communication speed from master to core     3 =  6017.44 MB/sec
+
+Total CPU time for main thread                    :        5.5 seconds
+Total CPU time summed for all threads             :       17.5 seconds
+
+Elapsed time spent obtaining a license            :        0.4 seconds
+Elapsed time spent pre-processing model (/PREP7)  :        0.0 seconds
+Elapsed time spent solution - preprocessing       :        2.0 seconds
+Elapsed time spent computing solution             :        1.9 seconds
+   Elapsed time in element formation & assembly   :        0.5 seconds
+   Elapsed time in equation solver                :        0.7 seconds
+   Elapsed time in element result calculations    :        0.7 seconds
+Elapsed time spent solution - postprocessing      :        0.1 seconds
+Elapsed time spent post-processing model (/POST1) :        1.0 seconds
+ 
+Equation solver used                              :            Sparse (symmetric)
+Sparse direct equation solver effective I/O rate  :        6.4 GB/sec
+
+Sum of disk space used on all processes           :       39.5 MB
+
+Sum of memory used on all processes               :      204.0 MB
+Sum of memory allocated on all processes          :     2880.0 MB
+Physical memory available                         :         16 GB
+Total amount of I/O written to disk               :        0.1 GB
+Total amount of I/O read from disk                :        0.1 GB
+
++------------------ E N D   M A P D L   S T A T I S T I C S -------------------+
+
+
+ *-----------------------------------------------------------------------------*
+ |                                                                             |
+ |                               RUN COMPLETED                                 |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Ansys MAPDL 2026 R1         Build 26.1         UP20260202    WINDOWS x64   |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |  Database Requested(-db)     1024 MB     Scratch Memory Requested   1024 MB |
+ |  Max Database Used(Master)      9 MB     Max Scratch Used(Master)     48 MB |
+ |  Max Database Used(Workers)     1 MB     Max Scratch Used(Workers)    48 MB |
+ |  Sum Database Used(All)        12 MB     Sum Scratch Used(All)       192 MB |
+ |                                                                             |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ |        CP Time      (sec) =         17.547       Time  =  19:39:08          |
+ |        Elapsed Time (sec) =         21.117       Date  =  12/22/2026        |
+ |                                                                             |
+ *-----------------------------------------------------------------------------*

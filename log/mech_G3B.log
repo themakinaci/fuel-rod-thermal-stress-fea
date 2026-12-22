@@ -1,0 +1,17 @@
+22:56:52 18 govde: ['pelet_alt180a', 'pelet_alt180b', 'pelet_alt180c', 'pelet_alt270a', 'pelet_alt270b', 'pelet_alt270c', 'pelet_alt90a', 'pelet_alt90b', 'pelet_alt90c', 'pelet_ust180a', 'pelet_ust180b', 'pelet_ust180c', 'pelet_ust270a', 'pelet_ust270b', 'pelet_ust270c', 'pelet_ust90a', 'pelet_ust90b', 'pelet_ust90c']
+22:56:52 temas sayisi: 0
+22:56:54 bolme cevre: 48 kenar, 8
+22:56:54 bolme dikey: 30 kenar, 13
+22:56:54 bolme 4.0: 21 kenar, 10
+22:57:03 AG 75317 dugum 17472 eleman, turler {'kHex20': 17472}, durum Solved
+22:57:03 3. asamadan yuzey sicakligi 486.327171
+22:58:29 isi_pelet: cozum durumu Done
+22:58:30 ISI -149.99997096803327 [W] | sicaklik 486.32717895507813 [C] .. 933.89312744140625 [C]
+22:58:33 orta duzlem: 9 yuz
+22:58:33 kesit x=0: 4 yuz
+22:58:33 kesit z=0: 4 yuz
+22:58:37 aktarim Solved
+22:58:39 silindirik eksenler X=[1.0, 0.0, 0.0] Y=[0.0, 0.0, -1.0] Z=[0.0, 1.0, 0.0]
+22:59:37 gerilme: cozum durumu Done
+22:59:39 GERILME -375.12005615234375 [MPa] .. 541.83052062988281 [MPa], ref 20 [C]
+BITTI

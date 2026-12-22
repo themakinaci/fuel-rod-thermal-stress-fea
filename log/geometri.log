@@ -1,0 +1,13 @@
+P10 pelet alan=4e-05 m2
+kaydedildi D:\YakitCubugu_v6\YakitCubugu\is\geo\P10.scdocx True
+P40 pelet alan=0.00016 m2
+kaydedildi D:\YakitCubugu_v6\YakitCubugu\is\geo\P40.scdocx True
+P5 pelet alan=2e-05 m2
+kaydedildi D:\YakitCubugu_v6\YakitCubugu\is\geo\P5.scdocx True
+ShareTopology turu <type 'ShareTopologyType'>: ['CompareTo', 'Equals', 'Format', 'GetHashCode', 'GetName', 'GetNames', 'GetType', 'GetTypeCode', 'GetUnderlyingType', 'GetValues', 'Groups', 'HasFlag', 'IsDefined', 'MemberwiseClone', 'Merge', 'None', 'Parse', 'ReferenceEquals', 'Share', 'ToBoolean', 'ToByte', 'ToChar', 'ToDateTime', 'ToDecimal', 'ToDouble', 'ToInt16', 'ToInt32', 'ToInt64', 'ToObject', 'ToSByte', 'ToSingle', 'ToString', 'ToType', 'ToUInt16', 'ToUInt32', 'ToUInt64', 'TryParse']
+ShareTopology sonra: Share
+C10 pelet alan=4e-05 m2
+C10 gaz alan=8.4e-07 m2
+C10 kilif alan=6.1e-06 m2
+kaydedildi D:\YakitCubugu_v6\YakitCubugu\is\geo\C10.scdocx True
+BITTI

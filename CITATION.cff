@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Bu depodaki içeriği kullanırsanız lütfen aşağıdaki gibi atıf yapın. / If you use this work, please cite it as below."
+title: "Yakıt çubuğunda sıcaklık ve ısıl gerilme analizi"
+type: software
+authors:
+  - name: themakinaci
+    website: "https://github.com/themakinaci"
+repository-code: "https://github.com/themakinaci/fuel-rod-thermal-stress-fea"
+license: MIT
+keywords:
+  - fea
+  - ansys
+  - nuclear fuel
+  - uranium dioxide
+  - thermal stress

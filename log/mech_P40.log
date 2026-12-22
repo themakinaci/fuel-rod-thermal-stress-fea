@@ -1,0 +1,42 @@
+19:40:40 2B davranis: AxiSymmetric
+19:40:40 govdeler: ['pelet']
+19:40:42 ag: 12281 dugum, 4000 eleman, durum Solved
+19:40:42 ag birimi: m
+19:40:42 goruntu asama4a_4b_ag.png
+19:40:42 3. asamadan yuzey sicakligi: 486.3272, 6.020 kW/m: 356.2201
+19:40:42 pelet malzemesi: UO2_k3_E200
+19:41:07 isil_4a_1: cozum durumu Done
+19:41:09 ISI isil_4a_1 -799.99999994005191 [W] | sicaklik 426.85000610351563 [C] .. 957.366455078125 [C]
+19:41:13 yapi_4a_1: aktarim Solved
+19:41:37 yapi_4a_1: cozum durumu Done
+19:41:39 yapi_4a_1: cevresel -450317459.10644531 [Pa] .. 775804748.53515625 [Pa], ref 20 [C]
+19:41:40 goruntu asama4a_1_cevresel.png
+19:41:41 pelet malzemesi: UO2_kT_E200
+19:42:04 isil_4a_2: cozum durumu Done
+19:42:05 ISI isil_4a_2 -799.99999993994527 [W] | sicaklik 426.85000610351563 [C] .. 846.1162109375 [C]
+19:42:07 yapi_4a_2: aktarim Solved
+19:42:32 yapi_4a_2: cozum durumu Done
+19:42:34 yapi_4a_2: cevresel -375915145.87402344 [Pa] .. 573978302.00195313 [Pa], ref 20 [C]
+19:42:34 goruntu asama4a_2_cevresel.png
+19:42:34 pelet malzemesi: UO2_kT_E200
+19:43:00 isil_4a_3: cozum durumu Done
+19:43:02 ISI isil_4a_3 -799.99999993989536 [W] | sicaklik 486.32717895507813 [C] .. 933.75445556640625 [C]
+19:43:05 yapi_4a_3: aktarim Solved
+19:43:30 yapi_4a_3: cozum durumu Done
+19:43:32 yapi_4a_3: cevresel -401576873.77929688 [Pa] .. 611723663.33007813 [Pa], ref 20 [C]
+19:43:33 goruntu asama4a_3_cevresel.png
+19:43:33 pelet malzemesi: UO2_kT_E200
+19:43:57 isil_4a_6020: cozum durumu Done
+19:43:59 ISI isil_4a_6020 -240.80000004689813 [W] | sicaklik 356.22006225585938 [C] .. 457.88232421875 [C]
+19:44:02 yapi_4a_6020: aktarim Solved
+19:44:27 yapi_4a_6020: cozum durumu Done
+19:44:29 yapi_4a_6020: cevresel -87670776.3671875 [Pa] .. 145990409.85107422 [Pa], ref 20 [C]
+19:44:29 goruntu asama4a_6020_cevresel.png
+19:44:31 pelet malzemesi: UO2_kT_ET
+19:44:55 isil_4b: cozum durumu Done
+19:44:56 ISI isil_4b -799.99999993989536 [W] | sicaklik 486.32717895507813 [C] .. 933.75445556640625 [C]
+19:44:59 yapi_4b: aktarim Solved
+19:45:24 yapi_4b: cozum durumu Done
+19:45:26 yapi_4b: cevresel -360361190.79589844 [Pa] .. 566154205.32226563 [Pa], ref 20 [C]
+19:45:26 goruntu asama4b_cevresel.png
+BITTI

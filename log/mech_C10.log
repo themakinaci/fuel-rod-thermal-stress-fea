@@ -1,0 +1,18 @@
+19:50:54 2B davranis: AxiSymmetric
+19:50:54 govdeler: ['pelet', 'kilif', 'gaz']
+19:50:54 pelet malzemesi: UO2_kT_E200
+19:50:57 ag: 14999 dugum, 4900 eleman, durum Solved
+19:50:57 ag birimi: m
+19:51:22 asama3: cozum durumu Done
+19:51:24 ISI asama3 -200 [W] | sicaklik 319.94473266601563 [C] .. 933.7528076171875 [C]
+19:51:25 goruntu asama3_ag.png
+19:51:26 goruntu asama3_sicaklik.png
+19:51:50 asama3_6020: cozum durumu Done
+19:51:52 ISI asama3_6020 -60.2 [W] | sicaklik 306.00335693359375 [C] .. 457.88088989257813 [C]
+19:52:39 tarama_5a: cozum durumu Done
+19:52:41 ISI tarama_5a -400 [W] | sicaklik 339.88946533203125 [C] .. 1948.013916015625 [C]
+19:53:09 tarama_5b_0: cozum durumu Done
+19:53:11 ISI tarama_5b_0 -400 [W] | sicaklik 339.88946533203125 [C] .. 1908.828857421875 [C]
+19:53:42 tarama_5b_03: cozum durumu Done
+19:53:43 ISI tarama_5b_03 -400 [W] | sicaklik 339.88946533203125 [C] .. 1739.254150390625 [C]
+BITTI
