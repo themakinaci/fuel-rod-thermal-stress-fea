@@ -2,7 +2,7 @@
 
 **Varsayımlar.** Kararlı durum; eksen boyunca değişmeyen, eksenel simetrik, deliksiz (dolu) pelet; pelet içinde düzgün ısı üretimi; $k$ yalnız sıcaklığa bağlı. Gerilme için: uzun silindir, doğrusal elastik ve izotrop malzeme, sabit $E$, $\nu$, $\alpha$, yüzeyde ve uçlarda dış yük yok.
 
-**Gösterim.** $R$ pelet yarıçapı, $R_i$ ve $R_o$ kılıfın iç ve dış yarıçapı, $q'$ doğrusal güç, $q'''=q'/(\pi R^2)$ hacimsel ısı üretimi, $T_0$ merkez, $T_s$ pelet yüzeyi, $T_{ort}$ hacim ortalaması, $T_{ref}$ gerilmesiz sıcaklık.
+**Gösterim.** $R$ pelet yarıçapı, $R_i$ ve $R_o$ kılıfın iç ve dış yarıçapı, $q'$ doğrusal güç, $q'''=q'/(\pi R^2)$ hacimsel ısı üretimi, $T_0$ merkez, $T_s$ pelet yüzeyi, $T_{ort}$ hacim ortalaması, $T_{ref}$ gerilmesiz sıcaklık. $T_{su}$ su sıcaklığı, $T_{co}$ ve $T_{ci}$ kılıfın dış ve iç yüzey sıcaklığı; $h_{su}$ ve $h_g$ su tarafının ve gaz aralığının ısı geçiş katsayısı; $k$ ve $k_z$ peletin ve kılıfın ısı iletkenliği. $E$ esneklik modülü, $\nu$ Poisson oranı, $\alpha$ ısıl genleşme katsayısı.
 
 ## 1. Pelette sıcaklık
 
@@ -84,4 +84,4 @@ $$\sigma_\theta(R)=\frac{\alpha E\thinspace q'}{8\pi k\thinspace (1-\nu)}\qquad(
 | $k=3$ W/(m·K), $T_s$ verili | 426.85 °C | 692.11 °C | 957.37 °C | 775.6 MPa | −387.8 MPa |
 | $k(T)$, bütün çubuk | 486.33 °C | 695.52 °C | 933.87 °C | 611.7 MPa | −348.5 MPa |
 
-(4) ve (5) uzun silindir ve sabit $E$ içindir. 10 mm boyundaki pelet ve sıcaklığa bağlı $E$ için sayısal çözüm gerekir. Bütün hesap: [`betik/elle_cozum.py`](betik/elle_cozum.py).
+Gerilmelerde $E=200$ GPa, $\nu=0.316$, $\alpha=1.0\times10^{-5}$ 1/K alınmıştır. (4) ve (5) uzun silindir ve sabit $E$ içindir. 10 mm boyundaki pelet ve sıcaklığa bağlı $E$ için sayısal çözüm gerekir. Bütün hesap: [`betik/elle_cozum.py`](betik/elle_cozum.py).

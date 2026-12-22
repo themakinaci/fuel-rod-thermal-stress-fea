@@ -1,6 +1,6 @@
 # Yakıt çubuğunda sıcaklık ve ısıl gerilme (Ansys Student 2026 R1)
 
-Temperature and thermal stress in a fresh PWR fuel rod: steady-state conduction through pellet, gap and cladding, and elastic thermal stress in the UO₂ pellet. Axisymmetric Ansys Mechanical models are checked against a semi-analytical solution and a full 3D model. All runs are scripted; solver logs and raw results are included. Documentation is in Turkish.
+Temperature and thermal stress in a fresh PWR fuel rod: steady-state conduction through pellet, gap and cladding, and elastic thermal stress in the UO₂ pellet. Axisymmetric Ansys Mechanical models are checked against a semi-analytical solution and a 270° 3D model. All runs are scripted; solver logs and results (CSV) are included. Documentation is in Turkish.
 
 Taze bir basınçlı su reaktörü (PWR) yakıt çubuğunda sıcaklık dağılımı ve bunun UO₂ pelette oluşturduğu ısıl gerilme. Soru: Güç arttıkça pelet ne kadar ısınır, yüzeyi hangi güçte dayanımını aşar? Aynı problem elle (yarı analitik), 2B eksenel simetrik ve 3B Ansys modeliyle çözüldü.
 
@@ -10,7 +10,7 @@ Taze bir basınçlı su reaktörü (PWR) yakıt çubuğunda sıcaklık dağılı
 
 ## Sonuç
 
-20 kW/m doğrusal güçte pelet merkezi 934 °C, yüzeyi 486 °C'dir. Sıcak merkez basmaya, soğuk yüzey çekmeye çalışır. 10 mm boyundaki gerçek pelette yüzey gerilmesi **5.5–6.7 kW/m** arasında malzemenin dayanımına ulaşır. Deneylerde ilk radyal çatlak yaklaşık 6 kW/m'de görülmüştür (Oguma 1983). PWR'lerde ortalama güç 17–19 kW/m olduğundan pelet olağan çalışmada çatlaktır; bu bir arıza değildir, parçaları metal kılıf tutar.
+20 kW/m doğrusal güçte pelet merkezi 934 °C, yüzeyi 486 °C'dir. Sıcak merkez genleşmek ister, daha soğuk olan yüzey buna direnir: Merkez basma, yüzey çekme altında kalır. 10 mm boyundaki gerçek pelette yüzey gerilmesi **5.5–6.7 kW/m** arasında malzemenin dayanımına ulaşır. Deneylerde ilk radyal çatlak yaklaşık 6 kW/m'de görülmüştür (Oguma 1983). PWR'lerde ortalama güç 17–19 kW/m olduğundan pelet olağan çalışmada çatlaktır; bu bir arıza değildir, parçaları metal kılıf tutar.
 
 ![Güç arttıkça sıcaklık ve gerilme](gorsel/yakit_cubugu.gif)
 
@@ -26,8 +26,8 @@ Taze bir basınçlı su reaktörü (PWR) yakıt çubuğunda sıcaklık dağılı
 | Kılıf iletkenliği | sıcaklığa bağlı | PNNL-29728, Bölüm 3.1.1 |
 | Gaz aralığı, su tarafı | 5700 ve 34000 W/(m²·K) | MIT 22.06, ödev 4 |
 | Su sıcaklığı | 300 °C | varsayım |
-| UO₂ E, ν | 200 GPa ya da E(T); 0.316 | INL BISON, OSTI 7137964, MATPRO |
-| UO₂ genleşme katsayısı | 1.0×10⁻⁵ 1/K | PNNL-29728, Bölüm 2.1.4 |
+| UO₂ E, ν | 200 GPa ya da E(T); 0.316 | Kobayashi vd., OSTI 7137964, MATPRO |
+| UO₂ genleşme katsayısı | 1.0×10⁻⁵ 1/K (gerilmede sabit) | PNNL-29728, Bölüm 2.1.4'teki bağıntının ortalaması |
 | UO₂ dayanımı | 146 MPa (oda sıcaklığı deneyi); MATPRO bağıntısı | ORNL 2021; MATPRO-V11 |
 
 ## Çözüm
@@ -112,6 +112,7 @@ Hepsi ikinci dereceden elemandır. 2B pelette eleman boyu 0.2 mm'den 0.1 mm'ye i
 - **Isı üretimi düzgün.** Gerçekte yüzeye yakın bölge daha çok ısı üretir; yüzey/merkez oranı 1.04–1.17 varsayılırsa merkez 5–21 °C daha soğuk çıkar.
 - **İletkenlik belirsizliği.** UO₂ iletkenliğindeki ±%10 pay, merkezi 20 kW/m'de 885–996 °C arasında oynatır.
 - **Doğrusal elastik.** Sürünme, çatlama ve çatlakların ısı iletimine etkisi yoktur.
+- **Pelet geometrisi ve malzeme.** Pelet düz silindirdir; gerçek peletlerin uçlarındaki çanak ve pah yoktur. Dış basınç ve kılıf teması hesaba katılmaz. Gerilmede α ve ν sabittir. E(T) bağıntısı 1300 °C'ye kadar geçerlidir, gerilme taraması bu yüzden 25 kW/m'de biter.
 - **Dayanım dağılır.** 146 MPa ve MATPRO değerleri ortalama davranıştır; tek tek peletlerde çatlama gücü farklı olur.
 - **Su sıcaklığı 300 °C sabittir.** Çubuk boyunca 277–325 °C arasındaki değişim merkezi −33 ile +36 °C oynatır.
 
@@ -136,11 +137,13 @@ python betik/elle_cozum.py     # hedefler ve malzeme tabloları
 python betik/gerilme_ek.py     # E(T) ve 10 mm'lik pelet
 python betik/aralik.py         # gaz aralığı modeli
 python betik/halden.py         # Halden karşılaştırması
+python betik/belirsizlik.py    # belirsizlik tablosu
+python betik/canlandirma.py    # 1–40 kW/m hedefleri
 python betik/grafik.py         # README grafikleri
 python betik/video.py          # canlandırma (ffmpeg gerekir)
 ```
 
-Ansys çözümlerinin sırası ve her betiğin görevi: [betik/calistir.md](betik/calistir.md). Ansys Student 2026 R1 ve Windows gerekir; bütün modeller öğrenci lisansının sınırları içindedir.
+Son iki betik depodaki `sonuc/` dosyalarını okur; Ansys'i yeniden koşmak gerekmez. Ansys çözümlerinin sırası ve her betiğin görevi: [betik/calistir.md](betik/calistir.md). Ansys Student 2026 R1 ve Windows gerekir; bütün modeller öğrenci lisansının sınırları içindedir.
 
 ## Kaynaklar
 
@@ -149,7 +152,7 @@ Ansys çözümlerinin sırası ve her betiğin görevi: [betik/calistir.md](beti
 - PNNL-29728, *MatLib-1.0: Nuclear Material Properties Library*. [NRC](https://www.nrc.gov/docs/ML2009/ML20099A090.pdf)
 - MIT OpenCourseWare 22.06, *Engineering of Nuclear Systems*, 2010, ödev 4. [OCW](https://ocw.mit.edu/courses/22-06-engineering-of-nuclear-systems-fall-2010/MIT22_06F10_pset04.pdf)
 - *Computer model for the UO₂ elastic modulus*. [OSTI 7137964](https://www.osti.gov/biblio/7137964)
-- UO₂ E = 200 GPa: INL BISON modeli. [arXiv:2211.13687](https://arxiv.org/abs/2211.13687)
+- K. Kobayashi, D. Kumar, S. B. Alam, *AI-Driven Non-Intrusive Uncertainty Quantification of Advanced Nuclear Fuels for Digital Twin-Enabling Technology*: UO₂ için sabit E = 200 GPa (BISON kılavuzundan aktarıyor). [arXiv:2211.13687](https://arxiv.org/abs/2211.13687)
 - MATPRO-Version 11: ν ve kırılma dayanımı. [OSTI 6442256](https://www.osti.gov/biblio/6442256)
 - *Transverse Rupture Strength of Uranium Dioxide*, ORNL/SPR-2021/2225. [OSTI 1887716](https://www.osti.gov/biblio/1887716)
 - NUREG/CR-6739 Cilt 2, *FRAPTRAN: Integral Assessment*, Ek A: IFA-432 ölçümleri. [NRC](https://www.nrc.gov/docs/ML0129/ML012960311.pdf)
@@ -163,4 +166,4 @@ Kod [MIT](LICENSE), metinler, görseller ve veriler [CC BY 4.0](LICENSE-CONTENT.
 
 ---
 
-**English.** Fresh PWR fuel rod at 20 kW/m: pellet centre 934 °C, pellet surface 486 °C. In a 10 mm pellet the surface hoop stress reaches the UO₂ strength at 5.5–6.7 kW/m, consistent with the reported onset of radial cracking at about 6 kW/m (Oguma 1983) and well below the PWR core-average power of 17–19 kW/m. Pellet cracking is expected in normal operation; the cladding holds the fragments. 2D axisymmetric Ansys results agree with the semi-analytical solution within 0.14 °C and with a 3D model within 0.2 °C and 0.4 % in stress. License: code MIT, all other content CC BY 4.0.
+**English.** Fresh PWR fuel rod at 20 kW/m: pellet centre 934 °C, pellet surface 486 °C. In a 10 mm pellet the surface hoop stress reaches the UO₂ strength at 5.5–6.7 kW/m, consistent with the reported onset of radial cracking at about 6 kW/m (Oguma 1983) and well below the PWR core-average power of 17–19 kW/m. Pellet cracking is expected in normal operation; the cladding holds the fragments. 2D axisymmetric Ansys results agree with the semi-analytical solution within 0.15 °C and with a 3D model within 0.2 °C and 0.4 % in stress. License: code MIT, all other content CC BY 4.0.

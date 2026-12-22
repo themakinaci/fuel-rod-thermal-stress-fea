@@ -4,7 +4,7 @@
 
 Bu depodaki kod (`LICENSE`) MIT lisanslıdır. Kod dışındaki içerik (metinler, görseller, animasyonlar, videolar, veriler) [Creative Commons Atıf 4.0 Uluslararası (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.tr) lisanslıdır.
 
-Kopyalayabilir, dağıtabilir, değiştirebilir ve ticari amaçla dahil kullanabilirsiniz. Tek koşul atıftır: adı, kaynağı ve lisansı belirtin, değişiklik yaptıysanız bunu söyleyin.
+Kopyalayabilir, dağıtabilir, değiştirebilir ve ticari amaçla da kullanabilirsiniz. Tek koşul atıftır: adı, kaynağı ve lisansı belirtin, değişiklik yaptıysanız bunu söyleyin.
 
 Önerilen atıf:
 

@@ -6,6 +6,7 @@ KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ANSYS = os.environ.get("AWP_ROOT261", r"C:\Program Files\ANSYS Inc\v261")
 IS = os.path.join(KOK, "is")          # Ansys calisma dosyalari (depoda yoktur)
 VERI, SONUC, LOG, GORSEL, BETIK = (os.path.join(KOK, a) for a in ("veri", "sonuc", "log", "gorsel", "betik"))
+for _d in (SONUC, LOG, GORSEL, os.path.join(IS, "geo"), os.path.join(IS, "cikti"), os.path.join(IS, "3b", "cikti")): os.makedirs(_d, exist_ok=True)
 
 def pencereler(pidler):
     """Verilen sureclerin gorunur iletisim pencereleri (#32770): {hwnd: metin}."""

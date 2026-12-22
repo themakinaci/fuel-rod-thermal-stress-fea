@@ -52,7 +52,7 @@ def olcek(x, cm, lo, hi, tik, bir):
     c.tick_params(colors=st.MUTED, labelsize=st.pt(18), length=3, pad=3)
     for s in c.spines.values(): s.set_color(st.MUTED); s.set_linewidth(.8)
     c.set_xticklabels([f"{t:g}".replace("-", "−") + (f" {bir}" if t == tik[-1] else "") for t in tik])
-olcek(k1, CT, *vT, (300, 800, 1300, 1800), "°C")
+olcek(k1, CT, *vT, (300, 700, 1100, 1500, 1900), "°C")
 # --- 2 boyuna kesit
 CS = plt.get_cmap("RdBu_r"); vS = 750
 yazi(k2, KY - 38, "Boyuna kesit: çevresel gerilme", KU, w="semibold"); a2 = kutu(k2, KY - 10, k2 + KH, KY - 10 + KH); a2.axis("off"); a2.set_xlim(-6.6, 6.6); a2.set_ylim(-6.6, 6.6)
@@ -82,7 +82,7 @@ q40, q25 = np.arange(1, 41), np.arange(1, 26); l1, = b1.plot([], [], color=st.IN
 n1, = b1.plot([], [], "o", color=st.INK, ms=9, zorder=9); n3, = b2.plot([], [], "o", color=st.INK, ms=9, zorder=9)
 b1.text(30.5, 1130, "merkez", color=st.INK, fontsize=F); b1.text(39, 480, "yüzey", color=st.MUTED, fontsize=F, ha="right"); b1.text(19.4, 1930, "PWR ort.", color=st.MUTED, fontsize=st.pt(17), va="center")
 b2.text(19.3, 60, "PWR ort.", color=st.MUTED, fontsize=st.pt(17), va="center")
-b2.plot([0, 25], [146, 146], color=ACC, lw=1.8); mt = M.dayanim_matpro(yuz[:25] + 273.15) / 1e6; b2.plot(q25, mt, color=ACC, lw=1.8, ls=(0, (5, 3))); b2.text(10.4, 62, "dayanım", color=ACC, fontsize=F)
+b2.plot([0, 25], [146, 146], color=ACC, lw=1.8); mt = M.dayanim_matpro(np.r_[300, yuz[:25]] + 273.15) / 1e6; b2.plot(np.r_[0, q25], mt, color=ACC, lw=1.8, ls=(0, (5, 3))); b2.text(10.4, 62, "dayanım", color=ACC, fontsize=F)
 band = b2.axvspan(Q1, Q2, color=ACC, alpha=0, lw=0); bt = b2.text(7.3, 560, "5.5–6.7 kW/m", color=ACC, fontsize=F, alpha=0, ha="left")
 # --- evreler
 fa = kutu(*FAZ); fa.axis("off"); fa.set_xlim(0, TOP - T0); fa.set_ylim(0, 1); s_ = 0
